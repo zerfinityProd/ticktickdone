@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ticktickdone-v5-offline';
+const CACHE_NAME = 'ticktickdone-v5.5-offline';
 const CORE_ASSETS = [
   './',
   './index.html',

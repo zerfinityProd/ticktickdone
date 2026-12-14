@@ -1,6 +1,6 @@
 /**
  * TickTickDone — Quality Inspector & Purchase Checklists
- * Modern Interactive Web App Logic (with Calculators, Quotes, Bundles, Hinglish & Offline Ready)
+ * Interactive Light App UI/UX (v5.5)
  */
 
 (function () {
@@ -74,7 +74,9 @@
     'calculator': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>',
     'printer': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>',
     'mic': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>',
-    'trash': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>'
+    'trash': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>',
+    'chevron-down': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
+    'plus': '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>'
   };
 
   function getIcon(key, fallbackKey = 'clipboard') {
@@ -87,17 +89,17 @@
      ========================================================================== */
   const UI_COPY = {
     en: {
-      heroTag: 'Pre-Purchase Quality Scrutiny',
-      heroTitle: 'Don\'t buy without <span class="highlight-text">verifying twice.</span>',
-      heroSub: 'Salespersons make bold verbal claims. TickTickDone gives you the exact technical checklist, live calculators, and written invoice clauses before you pay.',
+      heroTag: 'India\'s Pre-Purchase Quality App',
+      heroTitle: 'Verify before you pay. <span class="highlight-text">Zero showroom regrets.</span>',
+      heroSub: 'Interactive checklists, live calculators, and invoice clauses so salespeople never fool you.',
       bundlesTitle: 'Life-Event Bundles',
-      bundlesSub: 'Curated multi-product journeys for major Indian milestones',
-      selectTitle: 'Select What You\'re Buying',
+      bundlesSub: 'Multi-product journeys for big milestones',
+      selectTitle: 'Browse by Category',
       tabHome: 'Discover',
       tabCategories: 'Categories',
       tabActive: 'My Checks',
       tabShield: 'Bill Shield',
-      askSalespersonLabel: 'Ask the Salesperson:',
+      askSalespersonLabel: 'Ask Salesperson:',
       billClausesBtn: 'Bill Clauses',
       getInvoiceClauses: 'Get Invoice Clauses',
       printReportBtn: 'PDF Report',
@@ -105,30 +107,32 @@
       promoDesc: 'Showroom salespeople often promise 10-year warranties or genuine materials verbally. Use Bill Shield to lock specifications onto your invoice.',
       promoBtn: 'Open Bill Shield',
       quotesTitle: 'Showroom Price & Quote Comparison',
-      quotesSub: 'Save quotes from multiple shops while visiting the market (stored offline on your phone)',
-      addQuoteBtn: 'Save Shop Quote'
+      quotesSub: 'Save quotes from multiple shops offline while visiting the market',
+      addQuoteBtn: 'Save Quote',
+      tipToggleLabel: 'Tip & Ask Script'
     },
     hinglish: {
-      heroTag: 'Kharidne Se Pehle Quality Check',
-      heroTitle: 'Bina <span class="highlight-text">2-baar check kiye</span> mat kharido.',
-      heroSub: 'Showroom wale sirf bolte hain, bill pe nahi likhte. TickTickDone se exact quality check, price calculator aur pakke bill clauses abhi check karein.',
-      bundlesTitle: 'Life-Event Bundles (Ek Saath Checklists)',
-      bundlesSub: 'Naye ghar, shift hone, gaadi ya shaadi ke liye complete lists',
-      selectTitle: 'Aap Kya Kharid Rahe Ho?',
+      heroTag: 'Kharidne Se Pehle Quality Check App',
+      heroTitle: 'Pay karne se pehle check karo. <span class="highlight-text">Zero dhoka.</span>',
+      heroSub: 'Showroom wale sirf bolte hain, bill pe nahi likhte. Quality checklists, calculators aur pakke bill clauses yahan check karein.',
+      bundlesTitle: 'Life-Event Bundles (Complete Sets)',
+      bundlesSub: 'Naye ghar, rental shift, gaadi ya shaadi ki taiyari',
+      selectTitle: 'Category Se Chunein',
       tabHome: 'Discover',
       tabCategories: 'Categories',
       tabActive: 'Meri Checks',
       tabShield: 'Bill Shield',
-      askSalespersonLabel: 'Dukaandar Se Yeh Puchho:',
+      askSalespersonLabel: 'Dukaandar Se Puchho:',
       billClausesBtn: 'Bill Clauses',
-      getInvoiceClauses: 'Bill Pe Yeh Likhwao',
+      getInvoiceClauses: 'Bill Pe Likhwao',
       printReportBtn: 'PDF Report',
       promoTitle: 'Kisi Ke Bolne Par Bharosa Mat Karo',
-      promoDesc: 'Showroom wale 10-saal ki guarantee aur pure wood bol dete hain par bill pe nahi likhte. Bill Shield se exact terms bill pe likhwaayein.',
+      promoDesc: 'Showroom wale 10-saal ki guarantee aur pure wood bol dete hain par bill pe nahi likhte. Bill Shield se exact terms likhwaayein.',
       promoBtn: 'Bill Shield Kholo',
       quotesTitle: 'Showroom Rates Compare Karein',
-      quotesSub: 'Alag-alag dukaanon ka rate aur notes yahan save karein (bina internet ke bhi chalega)',
-      addQuoteBtn: 'Quote Save Karein'
+      quotesSub: 'Alag-alag dukaanon ka rate aur notes phone mein offline save karein',
+      addQuoteBtn: 'Quote Save Karein',
+      tipToggleLabel: 'Tip aur Sawaal'
     }
   };
 
@@ -172,13 +176,13 @@
     });
   }
 
-  function getAskSalespersonPrompt(item, product) {
+  function getAskSalespersonPrompt(item) {
     const lang = getLang();
     const title = item.title || '';
     if (lang === 'hinglish') {
       return `"Bhaiya, ${title} ke baare mein exact specification aur warranty kya aap tax invoice/estimate pe likh ke aur stamp laga ke doge?"`;
     }
-    return `"Could you please specify the exact standard for '${title}' in writing on the official estimate/invoice?"`;
+    return `"Could you please write the exact specification and warranty for '${title}' on our official estimate/invoice?"`;
   }
 
   /* ==========================================================================
@@ -244,14 +248,60 @@
   }
 
   /* ==========================================================================
-     05. LOCALSTORAGE STATE (Checklists + Shop Quotes)
+     05. LOCALSTORAGE STATE (Checklists + Custom Items + Shop Quotes)
      ========================================================================== */
   function storageKey(categoryId, productId) {
     return `ttd_checklist_${categoryId}_${productId}`;
   }
 
+  function customItemsKey(categoryId, productId) {
+    return `ttd_custom_${categoryId}_${productId}`;
+  }
+
   function quotesStorageKey(categoryId, productId) {
     return `ttd_quotes_${categoryId}_${productId}`;
+  }
+
+  function getCustomItems(categoryId, productId) {
+    try {
+      const raw = localStorage.getItem(customItemsKey(categoryId, productId));
+      return raw ? JSON.parse(raw) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function addCustomItem(categoryId, productId, title) {
+    const items = getCustomItems(categoryId, productId);
+    items.push({
+      id: 'custom-' + Date.now().toString(36),
+      title: title,
+      description: 'Personal showroom checkpoint added by you.',
+      priority: 'high',
+      isCustom: true
+    });
+    try {
+      localStorage.setItem(customItemsKey(categoryId, productId), JSON.stringify(items));
+    } catch (e) {}
+    return items;
+  }
+
+  function deleteCustomItem(categoryId, productId, itemId) {
+    const items = getCustomItems(categoryId, productId).filter(i => i.id !== itemId);
+    try {
+      localStorage.setItem(customItemsKey(categoryId, productId), JSON.stringify(items));
+    } catch (e) {}
+    const checkedSet = getCheckedItems(categoryId, productId);
+    if (checkedSet.has(itemId)) {
+      checkedSet.delete(itemId);
+      setCheckedItems(categoryId, productId, checkedSet);
+    }
+  }
+
+  function getMergedChecklist(categoryId, product) {
+    const base = (product && product.checklist) ? product.checklist : [];
+    const custom = getCustomItems(categoryId, product ? product.id : '');
+    return [...base, ...custom];
   }
 
   function getCheckedItems(categoryId, productId) {
@@ -292,12 +342,13 @@
 
   function getProgress(categoryId, productId) {
     const { product } = getProduct(categoryId, productId);
-    if (!product || !product.checklist) return { checked: 0, total: 0, percentage: 0, highTotal: 0, highRemaining: 0 };
-    const total = product.checklist.length;
+    if (!product) return { checked: 0, total: 0, percentage: 0, highTotal: 0, highRemaining: 0 };
+    const merged = getMergedChecklist(categoryId, product);
+    const total = merged.length;
     const checkedSet = getCheckedItems(categoryId, productId);
-    const checked = checkedSet.size;
+    const checked = merged.filter(i => checkedSet.has(i.id)).length;
     const percentage = total > 0 ? Math.round((checked / total) * 100) : 0;
-    const highItems = product.checklist.filter(i => (i.priority || '').toLowerCase() === 'high');
+    const highItems = merged.filter(i => (i.priority || '').toLowerCase() === 'high');
     const highRemaining = highItems.filter(i => !checkedSet.has(i.id)).length;
     return { checked, total, percentage, highTotal: highItems.length, highRemaining };
   }
@@ -367,7 +418,7 @@
     const indicator = document.getElementById('app-active-indicator');
 
     if (pill) {
-      pill.textContent = count === 1 ? '1 Active Check' : `${count} Active Checks`;
+      pill.textContent = count === 1 ? '1 Active' : `${count} Active`;
     }
     if (badge) {
       if (count > 0) {
@@ -389,7 +440,7 @@
     const { category, product } = getProduct(categoryId, productId);
     if (!product) return '';
 
-    const checklist = product.checklist || [];
+    const checklist = getMergedChecklist(categoryId, product);
     const highPriority = checklist.filter(i => (i.priority || '').toLowerCase() === 'high');
     const selectedPoints = highPriority.length > 0 ? highPriority : checklist.slice(0, 6);
 
@@ -413,6 +464,9 @@
   function openBillShieldModal(categoryId, productId) {
     const { product } = getProduct(categoryId, productId);
     if (!product) return;
+
+    const toastEl = document.getElementById('toast');
+    if (toastEl) toastEl.classList.remove('show');
 
     const modal = document.getElementById('bill-shield-modal');
     const title = document.getElementById('bill-modal-title');
@@ -457,6 +511,9 @@
   function openBundleModal(bundleId) {
     const bundle = getBundles().find(b => b.id === bundleId);
     if (!bundle) return;
+
+    const toastEl = document.getElementById('toast');
+    if (toastEl) toastEl.classList.remove('show');
 
     const modal = document.getElementById('bundle-modal');
     const title = document.getElementById('bundle-modal-title');
@@ -504,12 +561,12 @@
   }
 
   /* ==========================================================================
-     07. INTERACTIVE CALCULATORS (Gold, AC, Solar, Water Purifier)
+     07. INTERACTIVE LIGHT CALCULATORS (Gold, AC, Solar, Water Purifier)
      ========================================================================== */
   function renderCalculatorWidget(productId) {
     if (productId === 'gold-jewelry') {
       return `
-        <div class="calc-card" id="calc-widget" data-calc-type="gold">
+        <div class="calc-card calc-gold" id="calc-widget" data-calc-type="gold">
           <div class="calc-header">
             <span class="calc-icon">${getIcon('calculator')}</span>
             <div>
@@ -542,7 +599,7 @@
 
     if (productId === 'air-conditioner') {
       return `
-        <div class="calc-card" id="calc-widget" data-calc-type="ac">
+        <div class="calc-card calc-ac" id="calc-widget" data-calc-type="ac">
           <div class="calc-header">
             <span class="calc-icon">${getIcon('calculator')}</span>
             <div>
@@ -577,7 +634,7 @@
 
     if (productId === 'rooftop-solar') {
       return `
-        <div class="calc-card" id="calc-widget" data-calc-type="solar">
+        <div class="calc-card calc-solar" id="calc-widget" data-calc-type="solar">
           <div class="calc-header">
             <span class="calc-icon">${getIcon('calculator')}</span>
             <div>
@@ -602,7 +659,7 @@
 
     if (productId === 'water-purifier') {
       return `
-        <div class="calc-card" id="calc-widget" data-calc-type="water">
+        <div class="calc-card calc-water" id="calc-widget" data-calc-type="water">
           <div class="calc-header">
             <span class="calc-icon">${getIcon('calculator')}</span>
             <div>
@@ -655,10 +712,10 @@
       if (out) {
         out.innerHTML = `
           <div class="calc-metrics">
-            <div><span>Metal Value:</span><strong>₹${Math.round(metalVal).toLocaleString('en-IN')}</strong></div>
-            <div><span>Making (${makingPct}%):</span><strong>₹${Math.round(makingVal).toLocaleString('en-IN')}</strong></div>
-            <div><span>3% GST:</span><strong>₹${Math.round(gst).toLocaleString('en-IN')}</strong></div>
-            <div class="calc-total"><span>Expected Bill:</span><strong>₹${fairTotal.toLocaleString('en-IN')}</strong></div>
+            <div><span>Metal Value</span><strong>₹${Math.round(metalVal).toLocaleString('en-IN')}</strong></div>
+            <div><span>Making (${makingPct}%)</span><strong>₹${Math.round(makingVal).toLocaleString('en-IN')}</strong></div>
+            <div><span>3% GST</span><strong>₹${Math.round(gst).toLocaleString('en-IN')}</strong></div>
+            <div class="calc-total"><span>Expected Bill</span><strong>₹${fairTotal.toLocaleString('en-IN')}</strong></div>
           </div>
           ${verdict}
         `;
@@ -678,9 +735,9 @@
       if (out) {
         out.innerHTML = `
           <div class="calc-metrics">
-            <div><span>Recommended Capacity:</span><strong>${rec} Dual-Inverter</strong></div>
-            <div><span>Target BEE Rating:</span><strong>ISEER ≥ 5.0 (5-Star)</strong></div>
-            <div><span>Mandatory Spec:</span><strong>100% Inner-Grooved Copper</strong></div>
+            <div><span>Recommended Capacity</span><strong>${rec} Dual-Inverter</strong></div>
+            <div><span>Target BEE Rating</span><strong>ISEER ≥ 5.0 (5-Star)</strong></div>
+            <div><span>Mandatory Spec</span><strong>100% Inner-Grooved Copper</strong></div>
           </div>
         `;
       }
@@ -700,9 +757,9 @@
       if (out) {
         out.innerHTML = `
           <div class="calc-metrics">
-            <div><span>Recommended Plant:</span><strong>${kwNeeded} kW On-Grid (DCR)</strong></div>
-            <div><span>PM Surya Ghar Subsidy:</span><strong>₹${subsidy.toLocaleString('en-IN')}</strong></div>
-            <div><span>Est. Roof Needed:</span><strong>${roofRequired} sq ft ${roofOk ? '✅ Fits' : '⚠️ Tight'}</strong></div>
+            <div><span>Recommended Plant</span><strong>${kwNeeded} kW On-Grid (DCR)</strong></div>
+            <div><span>PM Surya Ghar Subsidy</span><strong>₹${subsidy.toLocaleString('en-IN')}</strong></div>
+            <div><span>Est. Roof Needed</span><strong>${roofRequired} sq ft ${roofOk ? '✅ Fits' : '⚠️ Tight'}</strong></div>
           </div>
         `;
       }
@@ -734,7 +791,7 @@
       .replace(/'/g, '&#039;');
   }
 
-  function showToast(message, duration = 3000) {
+  function showToast(message, duration = 2600) {
     const toast = document.getElementById('toast');
     if (!toast) return;
     toast.textContent = message;
@@ -772,14 +829,32 @@
     if (ogTitle) ogTitle.setAttribute('content', title);
   }
 
-  function setView(html) {
+  function setView(html, preserveScroll = false) {
     const main = document.getElementById('main-content');
     if (!main) return;
+    const prevScroll = window.scrollY;
     main.innerHTML = html;
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-    document.documentElement.scrollTop = 0;
-    document.body.scrollTop = 0;
+    if (preserveScroll) {
+      window.scrollTo({ top: prevScroll, left: 0, behavior: 'instant' });
+    } else {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    }
     updateCalculatorResults();
+  }
+
+  function renderProgressRingSvg(percentage, color = '#10b981') {
+    const r = 13;
+    const circ = 2 * Math.PI * r;
+    const offset = circ - (percentage / 100) * circ;
+    return `
+      <svg class="progress-ring-svg" viewBox="0 0 34 34" width="34" height="34" aria-hidden="true">
+        <circle class="ring-bg" cx="17" cy="17" r="${r}" fill="none" stroke-width="3.5"></circle>
+        <circle class="ring-fg" cx="17" cy="17" r="${r}" fill="none" stroke="${color}" stroke-width="3.5"
+          stroke-dasharray="${circ.toFixed(2)}" stroke-dashoffset="${offset.toFixed(2)}" stroke-linecap="round"></circle>
+      </svg>
+    `;
   }
 
   /* ==========================================================================
@@ -787,7 +862,49 @@
      ========================================================================== */
   let currentHomeCategoryFilter = 'all';
 
-  function renderHome() {
+  function buildProductCardHtml(prod) {
+    const { checked, total, percentage } = getProgress(prod.categoryId, prod.id);
+    const isStarted = checked > 0;
+    const isComplete = total > 0 && checked === total;
+
+    const footerHtml = isStarted ? `
+      <div class="card-progress-wrap">
+        <div class="card-progress-info">
+          <span class="card-progress-text">${checked}/${total} done</span>
+          <span class="card-progress-pct">${percentage}%</span>
+        </div>
+        <div class="card-progress-track">
+          <div class="card-progress-fill" style="width: ${percentage}%; background-color: ${isComplete ? '#10b981' : prod.categoryColor};"></div>
+        </div>
+      </div>
+    ` : `
+      <div class="card-meta-row">
+        <span class="card-checks-count">${total} Checks</span>
+        <span class="card-action-hint">Open &rarr;</span>
+      </div>
+    `;
+
+    return `
+      <article class="interactive-product-card" data-category-id="${prod.categoryId}" data-product-id="${prod.id}" tabindex="0" role="button">
+        <div class="card-image-hero" style="background: linear-gradient(135deg, ${prod.categoryColor}22 0%, #e2e8f0 100%);">
+          <img src="${prod.image}" alt="${escapeHtml(prod.name)}" class="card-img" loading="lazy" onerror="this.style.opacity='0'">
+          <div class="card-img-scrim"></div>
+          <span class="card-category-badge" style="background-color: ${prod.categoryColor};">
+            ${getIcon(prod.icon || prod.id)}
+          </span>
+          ${isComplete ? `<span class="card-status-badge complete">🛡️ Ready</span>` : ''}
+          ${isStarted && !isComplete ? `<span class="card-status-badge in-progress">${percentage}%</span>` : ''}
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">${escapeHtml(prod.name)}</h3>
+          <p class="card-description">${escapeHtml(prod.description || '')}</p>
+          ${footerHtml}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderHome(preserveScroll = false) {
     setActiveNav('home');
     setPageMeta(
       'TickTickDone — Smart Purchase Inspector & Buyer Checklists',
@@ -798,6 +915,23 @@
     const allProducts = getAllProducts();
     const bundles = getBundles();
     const totalCheckpoints = allProducts.reduce((acc, p) => acc + (p.checklist ? p.checklist.length : 0), 0);
+
+    // Quick-jump popular items directly in the light welcome strip (crisp SVG icons)
+    const quickPicks = [
+      { cat: 'furniture', prod: 'sofa', icon: 'sofa', color: '#10b981', label: 'Sofa' },
+      { cat: 'automobiles', prod: 'new-car', icon: 'new-car', color: '#f97316', label: 'New Car PDI' },
+      { cat: 'jewelry', prod: 'gold-jewelry', icon: 'gold-jewelry', color: '#eab308', label: '22K Gold' },
+      { cat: 'real-estate', prod: 'flat-possession', icon: 'flat-possession', color: '#0d9488', label: 'Flat Handover' },
+      { cat: 'electronics', prod: 'air-conditioner', icon: 'air-conditioner', color: '#3b82f6', label: 'AC' },
+      { cat: 'contracts-services', prod: 'rental-flat', icon: 'rental-flat', color: '#0284c7', label: 'Rental Flat' }
+    ];
+
+    const quickPicksHtml = quickPicks.map(q => `
+      <a href="#/category/${q.cat}/${q.prod}" class="quick-pick-chip">
+        <span class="quick-pick-icon" style="color: ${q.color}">${getIcon(q.icon)}</span>
+        <span>${q.label}</span>
+      </a>
+    `).join('');
 
     // Life-Event Bundles Carousel
     const bundlesHtml = bundles.map(b => {
@@ -813,103 +947,104 @@
         <button type="button" class="bundle-card" data-bundle-id="${b.id}" style="--bundle-color: ${b.color};">
           <div class="bundle-card-top">
             <span class="bundle-icon">${getIcon(b.icon)}</span>
-            <span class="bundle-count-pill">${b.items.length} Guides</span>
+            <span class="bundle-count-pill">${b.items.length} Lists</span>
           </div>
           <h3 class="bundle-title">${escapeHtml(b.title)}</h3>
           <p class="bundle-sub">${escapeHtml(b.subtitle)}</p>
           <div class="bundle-progress-mini">
             <div class="bundle-track-mini"><div class="bundle-fill-mini" style="width: ${bPct}%; background: ${b.color};"></div></div>
-            <span>${bPct}% ready</span>
+            <span>${bPct}%</span>
           </div>
         </button>
       `;
     }).join('');
 
-    // Horizontal filter pills
+    // Desktop Sidebar + Mobile Horizontal Pills
+    const sidebarItemsHtml = `
+      <button type="button" class="sidebar-cat-btn ${currentHomeCategoryFilter === 'all' ? 'active' : ''}" data-filter="all">
+        <span class="sidebar-dot" style="background: var(--color-primary);"></span>
+        <span class="sidebar-cat-name">All Checklists</span>
+        <span class="sidebar-cat-count">${allProducts.length}</span>
+      </button>
+      ${categories.map(c => `
+        <button type="button" class="sidebar-cat-btn ${currentHomeCategoryFilter === c.id ? 'active' : ''}" data-filter="${c.id}">
+          <span class="sidebar-dot" style="background: ${c.color};"></span>
+          <span class="sidebar-cat-name">${escapeHtml(c.name)}</span>
+          <span class="sidebar-cat-count">${(c.products || []).length}</span>
+        </button>
+      `).join('')}
+    `;
+
     const filterPillsHtml = `
-      <div class="category-pills-scroll" role="tablist" aria-label="Filter categories">
+      <div class="category-pills-scroll mobile-only-pills" role="tablist" aria-label="Filter categories">
         <button type="button" class="category-pill ${currentHomeCategoryFilter === 'all' ? 'active' : ''}" data-filter="all">
           <span>✨ All (${allProducts.length})</span>
         </button>
         ${categories.map(c => `
           <button type="button" class="category-pill ${currentHomeCategoryFilter === c.id ? 'active' : ''}" data-filter="${c.id}" style="--cat-color: ${c.color}">
             <span class="pill-icon">${getIcon(c.icon || c.id)}</span>
-            <span>${escapeHtml(c.name)} (${(c.products || []).length})</span>
+            <span>${escapeHtml(c.name)}</span>
           </button>
         `).join('')}
       </div>
     `;
 
-    // Filter products
-    const filteredProducts = currentHomeCategoryFilter === 'all'
-      ? allProducts
-      : allProducts.filter(p => p.categoryId === currentHomeCategoryFilter);
-
-    const productCardsHtml = filteredProducts.map(prod => {
-      const { checked, total, percentage } = getProgress(prod.categoryId, prod.id);
-      const isStarted = checked > 0;
-      const isComplete = total > 0 && checked === total;
-
-      const progressHtml = isStarted ? `
-        <div class="card-progress-wrap">
-          <div class="card-progress-info">
-            <span class="card-progress-text">${checked}/${total} Verified</span>
-            <span class="card-progress-pct">${percentage}%</span>
+    // Shelves by Category when "All" is selected, OR Grid when a category is selected
+    let catalogContentHtml = '';
+    if (currentHomeCategoryFilter === 'all') {
+      catalogContentHtml = categories.map(cat => {
+        const prods = (cat.products || []).map(p => ({
+          ...p,
+          categoryId: cat.id,
+          categoryName: cat.name,
+          categoryColor: cat.color
+        }));
+        return `
+          <div class="category-shelf-block">
+            <div class="shelf-header">
+              <div class="shelf-title-group">
+                <span class="shelf-icon-pill" style="background: ${cat.color}18; color: ${cat.color};">${getIcon(cat.icon || cat.id)}</span>
+                <h3>${escapeHtml(cat.name)}</h3>
+                <span class="shelf-count-badge">${prods.length}</span>
+              </div>
+              <button type="button" class="shelf-see-all-btn" data-filter="${cat.id}">View all &rarr;</button>
+            </div>
+            <div class="shelf-products-row">
+              ${prods.map(buildProductCardHtml).join('')}
+            </div>
           </div>
-          <div class="card-progress-track">
-            <div class="card-progress-fill" style="width: ${percentage}%; background-color: ${isComplete ? '#10b981' : prod.categoryColor};"></div>
+        `;
+      }).join('');
+    } else {
+      const cat = getCategory(currentHomeCategoryFilter);
+      const filtered = allProducts.filter(p => p.categoryId === currentHomeCategoryFilter);
+      catalogContentHtml = `
+        <div class="filtered-cat-banner" style="--cat-color: ${cat ? cat.color : '#10b981'}">
+          <div>
+            <h3>${cat ? escapeHtml(cat.name) : ''}</h3>
+            <p>${cat ? escapeHtml(cat.description) : ''}</p>
           </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-filter="all">Show All Categories</button>
         </div>
-      ` : `
-        <div class="card-meta-row">
-          <span class="card-checks-count">${(prod.checklist || []).length} Inspection Points</span>
-          <span class="card-action-hint">Inspect &rarr;</span>
+        <div class="interactive-grid compact-2col-grid">
+          ${filtered.map(buildProductCardHtml).join('')}
         </div>
       `;
-
-      return `
-        <article class="interactive-product-card" data-category-id="${prod.categoryId}" data-product-id="${prod.id}" tabindex="0" role="button">
-          <div class="card-image-hero" style="background: linear-gradient(135deg, ${prod.categoryColor}55 0%, #0f172a 100%);">
-            <img src="${prod.image}" alt="${escapeHtml(prod.name)}" class="card-img" loading="lazy" onerror="this.style.opacity='0'">
-            <div class="card-img-scrim" style="background: linear-gradient(180deg, rgba(15,23,42,0.1) 0%, rgba(15,23,42,0.85) 100%);"></div>
-            <span class="card-category-badge" style="background-color: ${prod.categoryColor};">
-              ${getIcon(prod.icon || prod.id)} ${escapeHtml(prod.categoryName)}
-            </span>
-            ${isComplete ? `<span class="card-status-badge complete">🛡️ Verified Ready</span>` : ''}
-            ${isStarted && !isComplete ? `<span class="card-status-badge in-progress">⚡ In Progress</span>` : ''}
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">${escapeHtml(prod.name)}</h3>
-            <p class="card-description">${escapeHtml(prod.description || '')}</p>
-            ${progressHtml}
-          </div>
-        </article>
-      `;
-    }).join('');
+    }
 
     const html = `
-      <section class="app-hero-banner">
-        <div class="hero-content">
-          <div class="hero-top-tag">
-            <span class="hero-tag-icon">🛡️</span>
-            <span>${t('heroTag')}</span>
+      <!-- Light & Vibrant Compact Welcome Strip -->
+      <section class="light-welcome-strip">
+        <div class="welcome-inner">
+          <div class="welcome-top-row">
+            <span class="welcome-pill">🛡️ ${t('heroTag')}</span>
+            <span class="welcome-stats-inline">${allProducts.length} Guides &bull; ${totalCheckpoints}+ Points &bull; Offline Ready</span>
           </div>
-          <h1 class="hero-heading">${t('heroTitle')}</h1>
-          <p class="hero-subtext">${t('heroSub')}</p>
-          
-          <div class="hero-stats-row">
-            <div class="stat-pill">
-              <span class="stat-num">${allProducts.length}</span>
-              <span class="stat-label">Product Checklists</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-num">${totalCheckpoints}+</span>
-              <span class="stat-label">Quality Points</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-num">Offline</span>
-              <span class="stat-label">Showroom Ready</span>
-            </div>
+          <h1 class="welcome-heading">${t('heroTitle')}</h1>
+          <p class="welcome-sub">${t('heroSub')}</p>
+          <div class="quick-picks-row" aria-label="Popular checklists">
+            <span class="quick-picks-label">Popular:</span>
+            ${quickPicksHtml}
           </div>
         </div>
       </section>
@@ -928,32 +1063,42 @@
           </div>
         </div>
 
-        <!-- Interactive Category Switcher -->
-        <div class="category-filter-header">
-          <h2 class="section-title">${t('selectTitle')}</h2>
-          <span class="section-count">${filteredProducts.length} Guides Available</span>
-        </div>
-        
-        ${filterPillsHtml}
+        <!-- Split Workspace: Desktop Category Rail + Product Shelves/Grid -->
+        <div class="discover-split-layout">
+          <aside class="desktop-cat-sidebar" aria-label="Category quick filter">
+            <div class="sidebar-sticky-box">
+              <h3 class="sidebar-heading">${t('selectTitle')}</h3>
+              <div class="sidebar-cat-list">
+                ${sidebarItemsHtml}
+              </div>
+            </div>
+          </aside>
 
-        <!-- Interactive Product Card Grid -->
-        <div class="interactive-grid" id="home-product-grid">
-          ${productCardsHtml}
-        </div>
+          <div class="discover-main-col">
+            <div class="mobile-filter-wrap">
+              <div class="category-filter-header">
+                <h2 class="section-title">${t('selectTitle')}</h2>
+              </div>
+              ${filterPillsHtml}
+            </div>
 
-        <!-- Quick Help Card -->
-        <div class="app-promo-card">
-          <div class="promo-icon">🛡️</div>
-          <div class="promo-text">
-            <h4>${t('promoTitle')}</h4>
-            <p>${t('promoDesc')}</p>
+            ${catalogContentHtml}
+
+            <!-- Quick Help Card -->
+            <div class="app-promo-card">
+              <div class="promo-icon">🛡️</div>
+              <div class="promo-text">
+                <h4>${t('promoTitle')}</h4>
+                <p>${t('promoDesc')}</p>
+              </div>
+              <a href="#/bill-shield" class="btn btn-primary btn-sm">${t('promoBtn')}</a>
+            </div>
           </div>
-          <a href="#/bill-shield" class="btn btn-primary btn-sm">${t('promoBtn')}</a>
         </div>
       </section>
     `;
 
-    setView(html);
+    setView(html, preserveScroll);
   }
 
   function renderCategories() {
@@ -967,7 +1112,7 @@
         <article class="category-hero-card" data-category-id="${cat.id}" tabindex="0" role="button">
           <div class="cat-card-img-wrap">
             <img src="${cat.image}" alt="${escapeHtml(cat.name)}" class="cat-card-img" loading="lazy">
-            <div class="cat-img-overlay" style="background: linear-gradient(135deg, ${cat.color}CC 0%, rgba(15,23,42,0.85) 100%);"></div>
+            <div class="cat-img-overlay" style="background: linear-gradient(135deg, ${cat.color}D4 0%, rgba(15,23,42,0.75) 100%);"></div>
           </div>
           <div class="cat-card-content">
             <div class="cat-icon-large">${getIcon(cat.icon || cat.id)}</div>
@@ -1011,28 +1156,12 @@
     setActiveNav('categories');
     setPageMeta(`${category.name} Checklists — TickTickDone`, category.description);
 
-    const products = category.products || [];
-    const productsHtml = products.map(prod => {
-      return `
-        <article class="interactive-product-card" data-category-id="${category.id}" data-product-id="${prod.id}" tabindex="0" role="button">
-          <div class="card-image-hero" style="background: linear-gradient(135deg, ${category.color}55 0%, #0f172a 100%);">
-            <img src="${prod.image}" alt="${escapeHtml(prod.name)}" class="card-img" loading="lazy" onerror="this.style.opacity='0'">
-            <div class="card-img-scrim"></div>
-            <span class="card-category-badge" style="background-color: ${category.color};">
-              ${escapeHtml(category.name)}
-            </span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">${escapeHtml(prod.name)}</h3>
-            <p class="card-description">${escapeHtml(prod.description || '')}</p>
-            <div class="card-meta-row">
-              <span class="card-checks-count">${(prod.checklist || []).length} Inspection Points</span>
-              <span class="card-action-hint">Start Check &rarr;</span>
-            </div>
-          </div>
-        </article>
-      `;
-    }).join('');
+    const prods = (category.products || []).map(p => ({
+      ...p,
+      categoryId: category.id,
+      categoryName: category.name,
+      categoryColor: category.color
+    }));
 
     const html = `
       <section class="app-body-container" style="padding-top: 1.25rem;">
@@ -1047,8 +1176,8 @@
           </div>
         </div>
 
-        <div class="interactive-grid">
-          ${productsHtml}
+        <div class="interactive-grid compact-2col-grid">
+          ${prods.map(buildProductCardHtml).join('')}
         </div>
       </section>
     `;
@@ -1057,79 +1186,171 @@
   }
 
   let currentChecklistFilter = 'all';
+  let isVerifiedDrawerOpen = false;
+  let expandAllTips = false;
 
-  function renderChecklist(categoryId, productId) {
+  function buildChecklistRowHtml(item, categoryId, productId, isChecked, compactVerified = false) {
+    const priority = (item.priority || 'medium').toLowerCase();
+    const priorityClass = `badge-${priority}`;
+    const showExpandable = Boolean(item.proTip || priority === 'high');
+
+    if (compactVerified) {
+      return `
+        <div class="checklist-row is-checked is-compact-verified" data-category-id="${categoryId}" data-product-id="${productId}" data-item-id="${item.id}">
+          <button type="button" class="checklist-check-btn checked" aria-label="Uncheck ${escapeHtml(item.title)}">
+            <span class="check-box-icon">${getIcon('check')}</span>
+          </button>
+          <div class="checklist-row-content">
+            <div class="checklist-row-header">
+              <h4 class="checklist-item-title">${escapeHtml(item.title)}</h4>
+              ${item.isCustom ? `<button type="button" class="custom-item-del-btn no-print" data-custom-del-id="${item.id}" aria-label="Delete custom item">${getIcon('trash')}</button>` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="checklist-row ${isChecked ? 'is-checked' : ''}" data-category-id="${categoryId}" data-product-id="${productId}" data-item-id="${item.id}">
+        <button type="button" class="checklist-check-btn ${isChecked ? 'checked' : ''}" aria-label="Toggle ${escapeHtml(item.title)}">
+          <span class="check-box-icon">${isChecked ? getIcon('check') : ''}</span>
+        </button>
+        
+        <div class="checklist-row-content">
+          <div class="checklist-row-header">
+            <h4 class="checklist-item-title">${escapeHtml(item.title)}</h4>
+            <div class="row-header-badges">
+              ${item.isCustom ? `<span class="priority-pill badge-custom">CUSTOM</span>` : `<span class="priority-pill ${priorityClass}">${priority === 'high' ? 'CRITICAL' : priority.toUpperCase()}</span>`}
+              ${item.isCustom ? `<button type="button" class="custom-item-del-btn no-print" data-custom-del-id="${item.id}" aria-label="Delete custom item">${getIcon('trash')}</button>` : ''}
+            </div>
+          </div>
+          
+          <p class="checklist-item-desc">${escapeHtml(item.description || '')}</p>
+
+          ${showExpandable ? `
+            <div class="row-tip-accordion ${expandAllTips ? 'is-open' : ''}">
+              <button type="button" class="row-tip-toggle no-print" aria-expanded="${expandAllTips ? 'true' : 'false'}">
+                <span class="tip-toggle-left">${getIcon('lightbulb')} ${t('tipToggleLabel')}</span>
+                <span class="tip-toggle-chevron">${getIcon('chevron-down')}</span>
+              </button>
+              <div class="row-tip-body">
+                ${priority === 'high' ? `
+                  <div class="ask-salesperson-chip">
+                    <span class="ask-label">${getIcon('mic')} ${t('askSalespersonLabel')}</span>
+                    <span class="ask-quote">${escapeHtml(getAskSalespersonPrompt(item))}</span>
+                  </div>
+                ` : ''}
+                ${item.proTip ? `
+                  <div class="checklist-protip-box">
+                    <span class="protip-badge">Insider Detail:</span>
+                    <p class="protip-text">${escapeHtml(item.proTip)}</p>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderChecklist(categoryId, productId, preserveScroll = false) {
     const { category, product } = getProduct(categoryId, productId);
     if (!category || !product) {
       renderHome();
       return;
     }
 
+    setActiveNav('categories');
     setPageMeta(`${product.name} Inspection Checklist — TickTickDone`, product.description);
 
-    const checklist = product.checklist || [];
+    const checklist = getMergedChecklist(categoryId, product);
     const checkedSet = getCheckedItems(categoryId, productId);
     const { checked, total, percentage, highRemaining } = getProgress(categoryId, productId);
     const quotes = getQuotes(categoryId, productId);
 
     const isComplete = total > 0 && checked === total;
 
-    // Risk status pill
-    let statusBadgeHtml = '';
+    // Compact Risk Pill for Unified Sticky Bar
+    let riskChipHtml = '';
     if (isComplete) {
-      statusBadgeHtml = `<div class="progress-status-pill certified">🛡️ 100% Certified Safe</div>`;
+      riskChipHtml = `<span class="unified-risk-pill certified">🛡️ Safe</span>`;
     } else if (highRemaining === 0) {
-      statusBadgeHtml = `<div class="progress-status-pill low-risk">✅ Critical Done (${total - checked} minor left)</div>`;
+      riskChipHtml = `<span class="unified-risk-pill low-risk">✅ Critical Done</span>`;
     } else {
-      statusBadgeHtml = `<div class="progress-status-pill high-risk">⚠️ ${highRemaining} Critical Unchecked</div>`;
+      riskChipHtml = `<span class="unified-risk-pill high-risk">⚠️ ${highRemaining} Critical</span>`;
     }
 
-    let filteredItems = checklist;
-    if (currentChecklistFilter === 'high') {
-      filteredItems = checklist.filter(i => (i.priority || '').toLowerCase() === 'high');
-    } else if (currentChecklistFilter === 'pending') {
-      filteredItems = checklist.filter(i => !checkedSet.has(i.id));
-    } else if (currentChecklistFilter === 'checked') {
-      filteredItems = checklist.filter(i => checkedSet.has(i.id));
-    }
+    // Group items cleanly based on filter
+    let itemsSectionHtml = '';
+    if (currentChecklistFilter === 'all') {
+      const pendingItems = checklist.filter(i => !checkedSet.has(i.id));
+      const verifiedItems = checklist.filter(i => checkedSet.has(i.id));
 
-    const itemsHtml = filteredItems.map((item) => {
-      const isChecked = checkedSet.has(item.id);
-      const priority = (item.priority || 'medium').toLowerCase();
-      const priorityClass = `badge-${priority}`;
-      const showAskScript = priority === 'high';
+      const criticalPending = pendingItems.filter(i => (i.priority || '').toLowerCase() === 'high');
+      const standardPending = pendingItems.filter(i => (i.priority || '').toLowerCase() !== 'high');
 
-      return `
-        <div class="checklist-row ${isChecked ? 'is-checked' : ''}" data-category-id="${categoryId}" data-product-id="${productId}" data-item-id="${item.id}">
-          <button type="button" class="checklist-check-btn ${isChecked ? 'checked' : ''}" aria-label="Toggle ${escapeHtml(item.title)}">
-            <span class="check-box-icon">${isChecked ? getIcon('check') : ''}</span>
-          </button>
-          
-          <div class="checklist-row-content">
-            <div class="checklist-row-header">
-              <h4 class="checklist-item-title">${escapeHtml(item.title)}</h4>
-              <span class="priority-pill ${priorityClass}">${priority.toUpperCase()}</span>
+      itemsSectionHtml += `
+        ${criticalPending.length > 0 ? `
+          <div class="stage-group">
+            <div class="stage-group-label critical-label">🔴 Must-Verify Critical (${criticalPending.length})</div>
+            <div class="checklist-items-stack">
+              ${criticalPending.map(i => buildChecklistRowHtml(i, categoryId, productId, false, false)).join('')}
             </div>
-            
-            <p class="checklist-item-desc">${escapeHtml(item.description || '')}</p>
-
-            ${showAskScript ? `
-              <div class="ask-salesperson-chip">
-                <span class="ask-label">${getIcon('mic')} ${t('askSalespersonLabel')}</span>
-                <span class="ask-quote">${escapeHtml(getAskSalespersonPrompt(item, product))}</span>
-              </div>
-            ` : ''}
-
-            ${item.proTip ? `
-              <div class="checklist-protip-box">
-                <span class="protip-badge">${getIcon('lightbulb')} Pro-Tip & Secret Specs:</span>
-                <p class="protip-text">${escapeHtml(item.proTip)}</p>
-              </div>
-            ` : ''}
           </div>
+        ` : ''}
+
+        ${standardPending.length > 0 ? `
+          <div class="stage-group">
+            <div class="stage-group-label standard-label">🟡 Quality, Finish & Paperwork (${standardPending.length})</div>
+            <div class="checklist-items-stack">
+              ${standardPending.map(i => buildChecklistRowHtml(i, categoryId, productId, false, false)).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${pendingItems.length === 0 ? `
+          <div class="all-done-banner">
+            <span>🎉</span>
+            <div>
+              <strong>All ${total} inspection checkpoints verified!</strong>
+              <p>Tap "Get Invoice Clauses" below to lock these specs into the seller's bill.</p>
+            </div>
+          </div>
+        ` : ''}
+
+        ${verifiedItems.length > 0 ? `
+          <div class="verified-drawer ${isVerifiedDrawerOpen ? 'is-open' : ''}">
+            <button type="button" class="verified-drawer-header no-print" id="btn-toggle-verified-drawer" aria-expanded="${isVerifiedDrawerOpen ? 'true' : 'false'}">
+              <span>✅ Verified Completed (${verifiedItems.length})</span>
+              <span class="verified-drawer-hint">${isVerifiedDrawerOpen ? 'Hide ▴' : 'Tap to review / undo ▾'}</span>
+            </button>
+            <div class="verified-drawer-body">
+              <div class="checklist-items-stack">
+                ${verifiedItems.map(i => buildChecklistRowHtml(i, categoryId, productId, true, true)).join('')}
+              </div>
+            </div>
+          </div>
+        ` : ''}
+      `;
+    } else {
+      let filtered = checklist;
+      if (currentChecklistFilter === 'high') {
+        filtered = checklist.filter(i => (i.priority || '').toLowerCase() === 'high');
+      } else if (currentChecklistFilter === 'pending') {
+        filtered = checklist.filter(i => !checkedSet.has(i.id));
+      } else if (currentChecklistFilter === 'checked') {
+        filtered = checklist.filter(i => checkedSet.has(i.id));
+      }
+
+      itemsSectionHtml = `
+        <div class="checklist-items-stack">
+          ${filtered.length > 0
+            ? filtered.map(i => buildChecklistRowHtml(i, categoryId, productId, checkedSet.has(i.id), false)).join('')
+            : '<div class="empty-state-card"><p>No checkpoints in this filter.</p></div>'}
         </div>
       `;
-    }).join('');
+    }
 
     // Quotes Comparison Widget
     const minQuotePrice = quotes.length > 0 ? Math.min(...quotes.filter(q => q.price > 0).map(q => q.price)) : 0;
@@ -1138,7 +1359,7 @@
         <div class="quote-saved-main">
           <strong>${escapeHtml(q.shop)}</strong>
           ${q.price > 0 ? `<span class="quote-price-tag">₹${q.price.toLocaleString('en-IN')}</span>` : ''}
-          ${q.price > 0 && q.price === minQuotePrice && quotes.length > 1 ? `<span class="quote-best-badge">Lowest Quote</span>` : ''}
+          ${q.price > 0 && q.price === minQuotePrice && quotes.length > 1 ? `<span class="quote-best-badge">Lowest</span>` : ''}
         </div>
         ${q.note ? `<p class="quote-saved-note">${escapeHtml(q.note)}</p>` : ''}
         <div class="quote-saved-meta">
@@ -1161,73 +1382,84 @@
           <p class="print-url">Verified via https://ticktickdone.zerfinity.com/?check=${categoryId}/${productId}</p>
         </div>
 
-        <!-- Sticky Sub-Bar -->
-        <div class="checklist-subbar no-print">
-          <a href="#/" class="subbar-back-btn">&larr; Back</a>
-          <span class="subbar-title">${escapeHtml(product.name)}</span>
-          <button type="button" class="btn btn-secondary btn-sm" id="btn-open-bill-shield">
-            ${getIcon('shield')} ${t('billClausesBtn')}
-          </button>
+        <!-- Single Unified Sticky Inspection Bar (~58px total) -->
+        <div class="unified-inspection-bar no-print">
+          <div class="unified-bar-inner">
+            <div class="unified-left">
+              <a href="#/" class="subbar-back-btn" aria-label="Back to Discover">&larr;</a>
+              <div class="unified-title-wrap">
+                <span class="unified-title">${escapeHtml(product.name)}</span>
+                <div class="unified-sub-metrics">
+                  <span id="progress-checked-label">${checked}/${total} verified</span>
+                  <span id="progress-risk-wrap">${riskChipHtml}</span>
+                </div>
+              </div>
+            </div>
+            <div class="unified-right">
+              <div class="ring-wrap" id="unified-ring-wrap" title="${percentage}% complete">
+                ${renderProgressRingSvg(percentage, isComplete ? '#10b981' : category.color)}
+                <span class="ring-pct-text">${percentage}%</span>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-open-bill-shield">
+                ${getIcon('shield')} <span class="hide-xs">${t('billClausesBtn')}</span>
+              </button>
+            </div>
+          </div>
+          <div class="unified-thin-bar-track">
+            <div class="unified-thin-bar-fill" id="checklist-progress-fill" style="width: ${percentage}%; background: ${category.color};"></div>
+          </div>
         </div>
 
         <div class="checklist-canvas">
-          <!-- Product Hero Card -->
-          <div class="checklist-product-hero">
-            <div class="checklist-hero-img-wrap" style="background: linear-gradient(135deg, ${category.color}55 0%, #0f172a 100%);">
+          <!-- Compact Product Header Card -->
+          <div class="checklist-product-hero compact-hero">
+            <div class="checklist-hero-img-wrap" style="background: linear-gradient(135deg, ${category.color}22 0%, #e2e8f0 100%);">
               <img src="${product.image}" alt="${escapeHtml(product.name)}" class="checklist-hero-img" loading="lazy" onerror="this.style.opacity='0'">
               <div class="checklist-hero-scrim"></div>
               <span class="checklist-cat-pill" style="background-color: ${category.color}">${escapeHtml(category.name)}</span>
             </div>
             <div class="checklist-hero-details">
-              <h1>${escapeHtml(product.name)} Inspection</h1>
+              <h1>${escapeHtml(product.name)}</h1>
               <p>${escapeHtml(product.description || '')}</p>
               ${product.tips ? `<div class="master-tip-callout"><strong>💡 Master Rule:</strong> ${escapeHtml(product.tips)}</div>` : ''}
             </div>
           </div>
 
-          <!-- Interactive Calculator (if applicable to product) -->
+          <!-- Interactive Calculator (if applicable) -->
           ${renderCalculatorWidget(productId)}
 
-          <!-- Sticky Interactive Progress & Risk Box -->
-          <div class="interactive-progress-card">
-            <div class="progress-info-row">
-              <div class="progress-metric">
-                <span class="progress-big-number" id="progress-checked-num">${checked}</span>
-                <span class="progress-total-label">of ${total} verified (${percentage}%)</span>
-              </div>
-              <div id="progress-risk-wrap">
-                ${statusBadgeHtml}
-              </div>
+          <!-- Filter Bar + Expand Tips Toggle -->
+          <div class="checklist-controls-row no-print">
+            <div class="checklist-filter-bar">
+              <button type="button" class="check-filter-pill ${currentChecklistFilter === 'all' ? 'active' : ''}" data-filter="all">
+                All (${checklist.length})
+              </button>
+              <button type="button" class="check-filter-pill ${currentChecklistFilter === 'high' ? 'active' : ''}" data-filter="high">
+                🔥 Critical (${checklist.filter(i => (i.priority || '').toLowerCase() === 'high').length})
+              </button>
+              <button type="button" class="check-filter-pill ${currentChecklistFilter === 'pending' ? 'active' : ''}" data-filter="pending">
+                ⏳ Left (${checklist.length - checked})
+              </button>
+              <button type="button" class="check-filter-pill ${currentChecklistFilter === 'checked' ? 'active' : ''}" data-filter="checked">
+                ✅ Done (${checked})
+              </button>
             </div>
-            <div class="progress-bar-container">
-              <div class="progress-bar-fill" id="checklist-progress-fill" style="width: ${percentage}%;"></div>
-            </div>
-          </div>
-
-          <!-- Interactive Filter Tabs -->
-          <div class="checklist-filter-bar no-print">
-            <button type="button" class="check-filter-pill ${currentChecklistFilter === 'all' ? 'active' : ''}" data-filter="all">
-              All (${checklist.length})
-            </button>
-            <button type="button" class="check-filter-pill ${currentChecklistFilter === 'high' ? 'active' : ''}" data-filter="high">
-              🔥 Critical (${checklist.filter(i => (i.priority || '').toLowerCase() === 'high').length})
-            </button>
-            <button type="button" class="check-filter-pill ${currentChecklistFilter === 'pending' ? 'active' : ''}" data-filter="pending">
-              ⏳ Pending (${checklist.length - checked})
-            </button>
-            <button type="button" class="check-filter-pill ${currentChecklistFilter === 'checked' ? 'active' : ''}" data-filter="checked">
-              ✅ Verified (${checked})
+            <button type="button" class="expand-all-tips-btn" id="btn-expand-all-tips">
+              ${expandAllTips ? 'Hide all tips ▴' : 'Expand all tips ▾'}
             </button>
           </div>
 
-          <!-- Items List -->
-          <div class="checklist-items-stack" id="checklist-items-stack">
-            ${itemsHtml || `
-              <div class="empty-state-card">
-                <p>No items matching this filter.</p>
-              </div>
-            `}
+          <!-- Grouped Checklist Items -->
+          <div id="checklist-items-container">
+            ${itemsSectionHtml}
           </div>
+
+          <!-- Add Custom Checkpoint -->
+          <form class="custom-check-form no-print" id="custom-check-form" data-category-id="${categoryId}" data-product-id="${productId}">
+            <span class="custom-plus-icon">${getIcon('plus')}</span>
+            <input type="text" id="custom-check-input" placeholder="Add your own check or shop note (e.g., 'Confirm delivery before Diwali')..." required maxlength="120">
+            <button type="submit" class="btn btn-secondary btn-sm">Add Point</button>
+          </form>
 
           <!-- Showroom Shop Quotes & Price Comparison -->
           <section class="quotes-section" id="quotes-section" data-category-id="${categoryId}" data-product-id="${productId}">
@@ -1265,7 +1497,7 @@
       </section>
     `;
 
-    setView(html);
+    setView(html, preserveScroll);
   }
 
   function renderActiveChecks() {
@@ -1306,7 +1538,7 @@
           </div>
         ` : `
           <div class="empty-active-card">
-            <span class="empty-icon">📝</span>
+            <span class="empty-icon empty-icon-svg" aria-hidden="true">${getIcon('clipboard')}</span>
             <h3>No checks started yet</h3>
             <p>Select any item from Furniture, Cars, Electronics, Property or Contracts to start evaluating quality points in the showroom!</p>
             <a href="#/" class="btn btn-primary" style="margin-top: 1rem;">Explore Checklists</a>
@@ -1459,7 +1691,6 @@
     const main = document.getElementById('main-content');
     if (!main) return;
 
-    // Live Calculator Inputs
     main.addEventListener('input', (e) => {
       if (e.target.closest('#calc-widget')) {
         updateCalculatorResults();
@@ -1471,10 +1702,26 @@
       }
     });
 
-    // Save Shop Quote Form
+    // Submit Forms: Custom Check & Shop Quotes
     main.addEventListener('submit', (e) => {
-      const form = e.target.closest('#quote-add-form');
-      if (form) {
+      const customForm = e.target.closest('#custom-check-form');
+      if (customForm) {
+        e.preventDefault();
+        const catId = customForm.dataset.categoryId;
+        const prodId = customForm.dataset.productId;
+        const inp = document.getElementById('custom-check-input');
+        const val = inp?.value?.trim();
+        if (val) {
+          addCustomItem(catId, prodId, val);
+          playPopSound();
+          renderChecklist(catId, prodId, true);
+          showToast('➕ Custom checkpoint added!');
+        }
+        return;
+      }
+
+      const quoteForm = e.target.closest('#quote-add-form');
+      if (quoteForm) {
         e.preventDefault();
         const section = document.getElementById('quotes-section');
         if (!section) return;
@@ -1486,20 +1733,69 @@
         if (shop) {
           saveQuote(catId, prodId, { shop, price, note });
           playPopSound();
-          renderChecklist(catId, prodId);
+          renderChecklist(catId, prodId, true);
           showToast('🏪 Quote saved offline for comparison!');
         }
       }
     });
 
     main.addEventListener('click', (e) => {
+      // Delete Custom Item
+      const customDel = e.target.closest('.custom-item-del-btn');
+      if (customDel) {
+        e.stopPropagation();
+        const row = customDel.closest('.checklist-row');
+        if (row) {
+          deleteCustomItem(row.dataset.categoryId, row.dataset.productId, customDel.dataset.customDelId);
+          renderChecklist(row.dataset.categoryId, row.dataset.productId, true);
+          showToast('Custom point removed.');
+        }
+        return;
+      }
+
+      // Toggle Inline Tip & Script Accordion
+      const tipToggle = e.target.closest('.row-tip-toggle');
+      if (tipToggle) {
+        e.stopPropagation();
+        const accordion = tipToggle.closest('.row-tip-accordion');
+        if (accordion) {
+          const isOpen = accordion.classList.toggle('is-open');
+          tipToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+        return;
+      }
+
+      // Toggle Expand All Tips
+      if (e.target.closest('#btn-expand-all-tips')) {
+        expandAllTips = !expandAllTips;
+        const hash = window.location.hash.replace(/^#\/?/, '').split('/');
+        if (hash[1] && hash[2]) {
+          renderChecklist(hash[1], hash[2], true);
+        }
+        return;
+      }
+
+      // Toggle Verified Drawer
+      if (e.target.closest('#btn-toggle-verified-drawer')) {
+        isVerifiedDrawerOpen = !isVerifiedDrawerOpen;
+        const drawer = document.querySelector('.verified-drawer');
+        const btn = document.getElementById('btn-toggle-verified-drawer');
+        if (drawer) drawer.classList.toggle('is-open', isVerifiedDrawerOpen);
+        if (btn) {
+          btn.setAttribute('aria-expanded', isVerifiedDrawerOpen ? 'true' : 'false');
+          const hint = btn.querySelector('.verified-drawer-hint');
+          if (hint) hint.textContent = isVerifiedDrawerOpen ? 'Hide ▴' : 'Tap to review / undo ▾';
+        }
+        return;
+      }
+
       // Delete Quote
       const delBtn = e.target.closest('.quote-del-btn');
       if (delBtn) {
         const section = document.getElementById('quotes-section');
         if (section) {
           deleteQuote(section.dataset.categoryId, section.dataset.productId, delBtn.dataset.quoteId);
-          renderChecklist(section.dataset.categoryId, section.dataset.productId);
+          renderChecklist(section.dataset.categoryId, section.dataset.productId, true);
           showToast('Quote removed.');
         }
         return;
@@ -1512,11 +1808,11 @@
         return;
       }
 
-      // Category Pill Filter on Home View
-      const pill = e.target.closest('.category-pill');
-      if (pill) {
-        currentHomeCategoryFilter = pill.dataset.filter;
-        renderHome();
+      // Category Filter (Pills, Desktop Sidebar, Shelf "View all", or "Show All Categories")
+      const filterEl = e.target.closest('[data-filter]');
+      if (filterEl && !filterEl.classList.contains('check-filter-pill')) {
+        currentHomeCategoryFilter = filterEl.dataset.filter;
+        renderHome(false);
         return;
       }
 
@@ -1542,7 +1838,7 @@
         return;
       }
 
-      // Checklist Item Toggle
+      // Checklist Item Toggle (Checkbox or row body, excluding accordions/buttons)
       const checkBtn = e.target.closest('.checklist-check-btn') || e.target.closest('.checklist-row');
       if (checkBtn) {
         const row = checkBtn.closest('.checklist-row');
@@ -1552,34 +1848,14 @@
           const itemId = row.dataset.itemId;
           if (catId && prodId && itemId) {
             const isChecked = toggleItem(catId, prodId, itemId);
-            row.classList.toggle('is-checked', isChecked);
-            const iconEl = row.querySelector('.check-box-icon');
-            const btnEl = row.querySelector('.checklist-check-btn');
-            if (iconEl) iconEl.innerHTML = isChecked ? getIcon('check') : '';
-            if (btnEl) btnEl.classList.toggle('checked', isChecked);
-
-            // Live update progress bar + risk pill
-            const { checked, total, percentage, highRemaining } = getProgress(catId, prodId);
-            const fill = document.getElementById('checklist-progress-fill');
-            if (fill) fill.style.width = `${percentage}%`;
-            const numEl = document.getElementById('progress-checked-num');
-            if (numEl) numEl.textContent = checked;
-            const totalLabel = document.querySelector('.progress-total-label');
-            if (totalLabel) totalLabel.textContent = `of ${total} verified (${percentage}%)`;
-            const riskWrap = document.getElementById('progress-risk-wrap');
-            if (riskWrap) {
-              if (total > 0 && checked === total) {
-                riskWrap.innerHTML = `<div class="progress-status-pill certified">🛡️ 100% Certified Safe</div>`;
-              } else if (highRemaining === 0) {
-                riskWrap.innerHTML = `<div class="progress-status-pill low-risk">✅ Critical Done (${total - checked} minor left)</div>`;
-              } else {
-                riskWrap.innerHTML = `<div class="progress-status-pill high-risk">⚠️ ${highRemaining} Critical Unchecked</div>`;
-              }
-            }
+            const { checked, total } = getProgress(catId, prodId);
+            renderChecklist(catId, prodId, true);
 
             if (total > 0 && checked === total) {
               launchConfetti();
               showToast('🎉 All checkpoints verified! Ready to buy with confidence!');
+            } else if (isChecked) {
+              showToast('✅ Moved to Verified (' + checked + '/' + total + ')', 1400);
             }
           }
         }
@@ -1592,7 +1868,7 @@
         currentChecklistFilter = checkFilter.dataset.filter;
         const hash = window.location.hash.replace(/^#\/?/, '').split('/');
         if (hash[1] && hash[2]) {
-          renderChecklist(hash[1], hash[2]);
+          renderChecklist(hash[1], hash[2], true);
         }
         return;
       }
@@ -1618,14 +1894,14 @@
         if (hash[1] && hash[2]) {
           if (confirm('Reset all verified checkpoints for this product?')) {
             resetChecklist(hash[1], hash[2]);
-            renderChecklist(hash[1], hash[2]);
+            renderChecklist(hash[1], hash[2], true);
             showToast('Checklist reset.');
           }
         }
         return;
       }
 
-      // Share Checklist (includes shareable query link)
+      // Share Checklist
       if (e.target.closest('#btn-share-checklist')) {
         const hash = window.location.hash.replace(/^#\/?/, '').split('/');
         if (hash[1] && hash[2]) {
@@ -1740,7 +2016,6 @@
   }
 
   function init() {
-    // Support shareable query param ?check=category/product
     try {
       const params = new URLSearchParams(window.location.search);
       const checkParam = params.get('check');
