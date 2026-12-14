@@ -19,9 +19,10 @@
 
   <title>TickTickDone — Smart Purchase Inspector</title>
 
-  <!-- Favicon -->
+  <!-- Favicon & PWA Manifest -->
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json">
 
   <!-- Fonts: Plus Jakarta Sans (Headings) + Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,20 +54,23 @@
           </span>
         </div>
 
-        <!-- Quick Search Bar / Trigger -->
-        <div class="search-container">
-          <div class="search-input-wrapper" id="search-trigger">
-            <span class="search-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-            </span>
-            <input type="search" id="search-input" class="search-input" placeholder="Search sofa, car PDI, gold..."
-              autocomplete="off" aria-label="Search purchase checklists">
-            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <!-- Quick Search & Language Switcher -->
+        <div class="header-actions-group">
+          <button type="button" id="btn-lang-toggle" class="lang-toggle-btn" aria-label="Switch language between English and Hinglish">EN | Hinglish</button>
+          <div class="search-container">
+            <div class="search-input-wrapper" id="search-trigger">
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </span>
+              <input type="search" id="search-input" class="search-input" placeholder="Search sofa, AC, rental, gold, used iPhone..."
+                autocomplete="off" aria-label="Search purchase checklists">
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            </div>
+            <div id="search-results" class="search-results" role="listbox" hidden></div>
           </div>
-          <div id="search-results" class="search-results" role="listbox" hidden></div>
         </div>
       </div>
     </header>
@@ -159,6 +163,24 @@
           <span>WhatsApp to Salesperson</span>
         </a>
       </div>
+    </div>
+  </div>
+
+  <!-- Global Modal: Life-Event Bundle -->
+  <div id="bundle-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="bundle-modal-title" hidden>
+    <div class="modal-backdrop" id="bundle-modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-icon-badge">✨</span>
+          <div>
+            <h3 id="bundle-modal-title" class="modal-title">Life-Event Bundle</h3>
+            <p id="bundle-modal-subtitle" class="modal-subtitle">Complete checklists for your milestone</p>
+          </div>
+        </div>
+        <button type="button" class="modal-close-btn" id="btn-close-bundle-modal" aria-label="Close bundle modal">&times;</button>
+      </div>
+      <div class="modal-body" id="bundle-modal-body"></div>
     </div>
   </div>
 

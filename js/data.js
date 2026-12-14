@@ -447,7 +447,7 @@ const APP_DATA = {
               "proTip": "BIFMA X5.1 compliance ensures the chair underwent severe proof load tests: 136 kg drop impact, 300 lb back pull test, and 100,000 caster cycle tests without structural failure."
             }
           ],
-          "image": "https://images.unsplash.com/photo-1589384267710-7a170981ca78?auto=format&fit=crop&w=800&q=80"
+          "image": "https://images.unsplash.com/photo-1688578735427-994ecdea3ea4?auto=format&fit=crop&w=800&q=80"
         }
       ],
       "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
@@ -906,7 +906,177 @@ const APP_DATA = {
               "proTip": "Modern inverter refrigerators operate between 35 dB and 39 dB (whisper quiet). Anything over 42 dB will produce noticeable humming in open-concept kitchens or studio apartments."
             }
           ],
-          "image": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=800&q=80"
+          "image": "https://images.unsplash.com/photo-1721613877687-c9099b698faa?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "id": "air-conditioner",
+          "name": "Air Conditioner (AC)",
+          "icon": "air-conditioner",
+          "image": "https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=800&q=80",
+          "description": "Scrutinize 100% copper coils, dual-inverter compressor, BEE ISEER star ratings, and comprehensive PCB warranty terms.",
+          "tips": "Never buy an AC based solely on tonnage claims. Ensure 100% inner-grooved copper condenser coils, dual-rotary inverter technology, and an explicit written 5-year comprehensive warranty covering the expensive outdoor PCB.",
+          "checklist": [
+            {
+              "id": "copper-condenser-tubes",
+              "title": "100% Grooved Copper Condenser & Evaporator",
+              "description": "Ensure condenser coil, evaporator, and connecting pipes are 100% pure copper, NOT aluminum or alloy.",
+              "priority": "high",
+              "proTip": "Beware of salesman terms like \"alloy condenser\" or \"PFC\". Aluminum coils cannot be welded when corroded by environmental drain gases, costing ₹8,000+ for replacement. Verify \"100% Copper\" is printed on the tax invoice."
+            },
+            {
+              "id": "compressor-type-technology",
+              "title": "Dual-Rotary Inverter Compressor",
+              "description": "Verify whether compressor is twin-rotary/dual inverter vs basic single-cylinder inverter.",
+              "priority": "high",
+              "proTip": "Dual-inverter compressors have twin rotors operating at 180° phase difference, cutting vibration, noise, and power consumption while cooling faster up to 52°C ambient Indian summer temperatures."
+            },
+            {
+              "id": "room-tonnage-calculation",
+              "title": "Room Tonnage & Heat Load Sizing",
+              "description": "Match exact tonnage to room size, floor level, and direct sunlight exposure.",
+              "priority": "high",
+              "proTip": "A standard 140-160 sq ft room on top floors or with large west-facing glass needs 1.5 Ton, not 1 Ton! Undersized ACs run at 100% compressor load non-stop, doubling power consumption."
+            },
+            {
+              "id": "bee-iseer-rating-year",
+              "title": "BEE Star Rating & Current Year Label",
+              "description": "Verify BEE Star rating validity label year (BEE energy thresholds tighten every 2 years).",
+              "priority": "high",
+              "proTip": "Check the \"Validity Period\" on the BEE star label. Units manufactured under older rating cycles consume 10-15% more power. Look for an ISEER rating of 5.0 or higher for true 5-star savings."
+            },
+            {
+              "id": "pcb-comprehensive-warranty",
+              "title": "Printed Circuit Board (PCB) Warranty Terms",
+              "description": "Demand 5-year comprehensive warranty coverage explicitly covering both indoor and outdoor PCBs.",
+              "priority": "high",
+              "proTip": "Compressors carry 10-year warranties, but outdoor PCBs fail frequently due to voltage surges and cost ₹7,000-₹12,000. Get \"5-Year Comprehensive Warranty on All Parts including PCB & Gas\" stamped on the bill."
+            },
+            {
+              "id": "refrigerant-gas-type",
+              "title": "Eco-Friendly R32 Refrigerant Gas",
+              "description": "Confirm the unit uses modern R32 refrigerant rather than obsolete R410A.",
+              "priority": "medium",
+              "proTip": "R32 has zero Ozone Depletion Potential and 1/3rd the Global Warming Potential of R410A. It is a single-component gas, making top-ups simpler and cooling efficiency noticeably higher."
+            },
+            {
+              "id": "installation-kit-inclusions",
+              "title": "Standard Installation Kit & Rate Card In Writing",
+              "description": "Verify included copper pipe length, wall mount bracket, and technician labor charges in writing.",
+              "priority": "medium",
+              "proTip": "Free/standard installation rarely includes outdoor wall brackets (₹750-₹1,200), copper piping beyond 3 meters (₹850-₹1,100/meter), or power plugs. Get the technician rate card in writing before purchase."
+            }
+          ]
+        },
+        {
+          "id": "digital-camera",
+          "name": "Cameras (DSLR & Mirrorless)",
+          "icon": "digital-camera",
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+          "description": "Check sensor size, shutter count, dead pixels, in-body stabilization, and official Indian brand warranty.",
+          "tips": "Never buy a camera without verifying mechanical shutter actuations and official Indian distributor warranty. Grey-market imported cameras lack authorized service center support in India.",
+          "checklist": [
+            {
+              "id": "sensor-format-crop",
+              "title": "Sensor Size & Crop Factor (Full-Frame vs APS-C)",
+              "description": "Confirm physical sensor dimensions for your low-light, portrait, and dynamic range needs.",
+              "priority": "high",
+              "proTip": "Full-frame (36x24mm) provides unmatched low-light cleanliness and depth of field. APS-C (1.5x crop) offers compact portability, extra telephoto reach, and significantly cheaper lens lineups."
+            },
+            {
+              "id": "shutter-count-verification",
+              "title": "Mechanical Shutter Count (Zero-Actuation Check)",
+              "description": "Verify the body is brand new and not a refurbished or showroom demo unit.",
+              "priority": "high",
+              "proTip": "Take a sample RAW picture in the shop, upload to camerashuttercount.com on your phone, and ensure total shutter actuations are under 10. Reject bodies with counts over 50."
+            },
+            {
+              "id": "sensor-dead-pixels-dust",
+              "title": "Sensor Dead Pixels & Dust Inspection",
+              "description": "Shoot at small apertures and long exposures to detect stuck pixels or scratched sensor glass.",
+              "priority": "high",
+              "proTip": "Take a 2-second exposure with lens cap on at ISO 1600. Zoom to 100% on the camera LCD: bright red/green/white specks are dead sensor pixels. Take an f/22 shot of a plain wall to verify zero sensor dust."
+            },
+            {
+              "id": "brand-warranty-vs-grey-market",
+              "title": "Official Indian Brand Warranty Card",
+              "description": "Verify official distributor warranty card with matching body and lens serial numbers.",
+              "priority": "high",
+              "proTip": "Grey-market cameras are sold with 15% discounts, but Sony India, Canon India, and Nikon India will refuse service or charge exorbitant penalty fees. Ensure invoice has printed serial number and GST breakup."
+            },
+            {
+              "id": "ibis-stabilization",
+              "title": "5-Axis In-Body Image Stabilization (IBIS)",
+              "description": "Verify sensor-shift mechanical stabilization for steady handheld shooting.",
+              "priority": "medium",
+              "proTip": "5-axis IBIS provides 4 to 6 stops of shake correction, making non-stabilized fast prime lenses handheld-friendly for both dim ambient photos and smooth handheld video."
+            },
+            {
+              "id": "video-codecs-thermal-limits",
+              "title": "10-Bit Video Codecs & Overheating Thresholds",
+              "description": "Check 4K frame rates, 10-bit 4:2:2 color profiles, and continuous recording limits.",
+              "priority": "medium",
+              "proTip": "For video creators, verify internal 10-bit 4:2:2 recording and Log curves (S-Log3, C-Log3). Research thermal shutdown limits under hot Indian outdoor ambient temperatures."
+            },
+            {
+              "id": "original-battery-hologram",
+              "title": "Authentic Battery Hologram & Box Accessories",
+              "description": "Check for OEM security hologram on the lithium-ion battery and charger.",
+              "priority": "medium",
+              "proTip": "Counterfeit camera batteries look nearly identical to OEM packs but swell and pose fire hazards. Verify weight, gold terminal pins, and 3D security hologram on the pack."
+            }
+          ]
+        },
+        {
+          "id": "used-smartphone",
+          "name": "Used iPhone / Pre-Owned Phone",
+          "icon": "used-smartphone",
+          "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+          "description": "Verify battery health & cycle count, True Tone, Face ID, replaced parts history, IMEI blacklist, and MDM locks.",
+          "tips": "Never buy a second-hand iPhone or flagship Android without factory resetting it in front of the seller and logging in with your own Apple ID/Google account to rule out iCloud or EMI/MDM locks.",
+          "checklist": [
+            {
+              "id": "parts-service-history",
+              "title": "Replaced Parts & Service History Check",
+              "description": "Open Settings > General > About (iOS) to verify whether Display, Battery, or Camera was replaced.",
+              "priority": "high",
+              "proTip": "If you see \"Unknown Part\" or \"Important Display Message\", a third-party non-genuine screen or battery was installed. True Tone disappearing from Control Center also exposes cheap screen swaps."
+            },
+            {
+              "id": "battery-health-cycles",
+              "title": "Genuine Battery Health (>= 85%) & Charge Cycles",
+              "description": "Check Maximum Capacity % and verify battery was not boosted via a tag-on flex cable.",
+              "priority": "high",
+              "proTip": "Dishonest shops reprogram iPhone battery chips to show 100% health on worn cells. Connect to 3uTools or CoconutBattery on a laptop if possible, or test 15 minutes of 4K video recording: fake/boosted batteries drop 10-15% rapidly."
+            },
+            {
+              "id": "icloud-mdm-emi-lock",
+              "title": "Factory Reset, iCloud Lock & EMI/MDM Lock Test",
+              "description": "Erase all content & settings in person and ensure no corporate MDM or finance lock returns on setup.",
+              "priority": "high",
+              "proTip": "Many cheap OLX/local phones are bought on unpaid Bajaj/KreditBee EMIs or stolen corporate devices. Complete a full \"Erase All Content & Settings\" over mobile hotspot and activate with your own SIM before paying."
+            },
+            {
+              "id": "face-id-biometrics-truetone",
+              "title": "Face ID / Fingerprint & True Tone Verification",
+              "description": "Enroll your own face/finger and test front & back camera focus, portrait blur, and LiDAR.",
+              "priority": "high",
+              "proTip": "Broken Face ID usually means prior water damage or a botched screen repair — it cannot be fixed cheaply. Test 0.5x ultrawide, 1x, and telephoto lenses against a plain white wall to spot sensor dust spots."
+            },
+            {
+              "id": "imei-gst-bill-match",
+              "title": "IMEI Match (Box, SIM Tray & Settings) + Original Bill",
+              "description": "Dial *#06# and verify IMEI matches the original GST tax invoice and retail box.",
+              "priority": "high",
+              "proTip": "Insist on the original purchase invoice (matching seller Aadhaar/ID) to protect yourself if the phone turns out to be reported stolen. Verify SIM tray water-damage sticker (LCI) is white, not red."
+            },
+            {
+              "id": "mic-speaker-charging-port",
+              "title": "Calls, Ear Speaker, Charging Port & 5G Bands Test",
+              "description": "Make a live phone call using your SIM to verify proximity sensor, call clarity, and Wi-Fi/Bluetooth.",
+              "priority": "medium",
+              "proTip": "Check earpiece speaker vs loudspeaker balance using stereo audio, test wireless charging if supported, and ensure Indian 5G bands work properly (especially on imported US/Dubai units)."
+            }
+          ]
         }
       ],
       "image": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=800&q=80"
@@ -1234,6 +1404,51 @@ const APP_DATA = {
             }
           ],
           "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "id": "ev-vehicle",
+          "name": "EV Car & Electric Scooter",
+          "icon": "ev-vehicle",
+          "image": "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?auto=format&fit=crop&w=800&q=80",
+          "description": "Check LFP vs NMC battery chemistry, BMS warranty SoH threshold, real-world range, charger wiring, and software bugs.",
+          "tips": "Ignore IDC/ARAI claimed range — divide IDC range by 0.70 to 0.75 for realistic Indian city AC range. Always confirm written home-charger installation cost and parking society NOC.",
+          "checklist": [
+            {
+              "id": "battery-chemistry-lfp-nmc",
+              "title": "Battery Chemistry (LFP vs NMC) & IP67 Rating",
+              "description": "Confirm battery cell chemistry, thermal management (liquid vs air cooled), and water/dust ingress rating.",
+              "priority": "high",
+              "proTip": "LFP (Lithium Iron Phosphate) batteries tolerate high Indian summer heat better, handle 100% daily charging safely, and last 2x more charge cycles than NMC batteries."
+            },
+            {
+              "id": "battery-warranty-soh-clause",
+              "title": "Battery Warranty & State-of-Health (SoH) Threshold",
+              "description": "Verify exact years/km coverage and at what % battery degradation warranty replacement triggers.",
+              "priority": "high",
+              "proTip": "Read the fine print: a \"8-year warranty\" usually triggers replacement only if State-of-Health (SoH) drops below 70%. Also check if commercial/fleet exclusions or missed service intervals void the battery warranty."
+            },
+            {
+              "id": "charger-wiring-society-noc",
+              "title": "Home Charger Inclusion, Earthing & Sanctioned Load",
+              "description": "Verify 3.3kW vs 7.2kW AC charger inclusion, MCB/RCCB wiring cost, and RWA parking permission.",
+              "priority": "high",
+              "proTip": "Dealers often exclude 15-meter armored copper cabling and dedicated earthing pits from the free installation, adding ₹12,000-₹25,000 later. Check if your EV meter needs a DISCOM load enhancement first."
+            },
+            {
+              "id": "fast-charging-standard-ccs2",
+              "title": "DC Fast Charging Speed & Connector Standard (CCS2)",
+              "description": "Verify peak DC charging kW rate and universal CCS2 port compatibility for highway trips.",
+              "priority": "medium",
+              "proTip": "Some budget EVs throttle DC fast charging below 25kW or use proprietary connectors. Confirm 10-80% real-world highway fast-charging time and thermal throttling after back-to-back fast charges."
+            },
+            {
+              "id": "regen-braking-clearance-pdi",
+              "title": "Underbody Battery Shield Ground Clearance & PDI",
+              "description": "Inspect underbody battery pack casing for transit scrapes and test regenerative braking levels.",
+              "priority": "high",
+              "proTip": "During Pre-Delivery Inspection, bend down with a flashlight and inspect the underbody battery tray for speed-breaker scrapes. Verify zero drivetrain error codes and both physical + NFC key cards work."
+            }
+          ]
         }
       ],
       "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
@@ -1577,7 +1792,111 @@ const APP_DATA = {
               "proTip": "For motorized roller or zebra blinds, look for tubular motors from reputable brands (Somfy, Tuya, or Dooya) that offer a 5-year replacement warranty on motors and remotes."
             }
           ],
-          "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+          "image": "https://images.unsplash.com/photo-1528822855841-e8bf3134cdc9?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "id": "windows-doors",
+          "name": "Windows & Doors (UPVC / Aluminium / Wood)",
+          "icon": "windows-doors",
+          "image": "https://images.unsplash.com/photo-1525570665650-76bb26af503d?auto=format&fit=crop&w=800&q=80",
+          "description": "Scrutinize UPVC profile wall thickness, galvanized steel reinforcement, DGU soundproof glass, and multi-point locks.",
+          "tips": "Never buy UPVC or aluminium windows without measuring profile wall thickness and testing steel reinforcement with a magnet. Thin unreinforced frames warp under summer heat and leak monsoon rain.",
+          "checklist": [
+            {
+              "id": "profile-wall-thickness",
+              "title": "Profile Outer Wall Thickness (Class A UPVC)",
+              "description": "Ensure profile wall thickness is Class A standard (≥ 2.8mm) or commercial aluminium ≥ 1.5mm.",
+              "priority": "high",
+              "proTip": "Demand Class A lead-free multi-chambered UPVC profiles (Fenesta, Kommerling, Aluplast, Deceuninck). Ask to inspect an extruded cross-section sample with a vernier caliper before ordering."
+            },
+            {
+              "id": "galvanized-steel-reinforcement",
+              "title": "Galvanized Steel Core Reinforcement (GI)",
+              "description": "Verify 1.5mm hot-dip galvanized steel reinforcement inserted inside UPVC profiles.",
+              "priority": "high",
+              "proTip": "Fabricators often skip steel reinforcement or use cheap 0.8mm raw iron that rusts inside. Test all frame and sash members with a strong neodymium magnet — the magnet must grip firmly along the entire span."
+            },
+            {
+              "id": "glass-specification-dgu",
+              "title": "Glass Specification: Double Glazed Units (DGU)",
+              "description": "Specify toughened glass and air gap thickness for sound and thermal insulation.",
+              "priority": "high",
+              "proTip": "For traffic noise and heat reduction, specify Double Glazed Units (DGU): 5mm Toughened + 12mm Argon/Air gap + 5mm Toughened. Never accept plain non-toughened float glass which shatters dangerously."
+            },
+            {
+              "id": "multi-point-locking-hardware",
+              "title": "Multi-Point Espagnolette Locking Hardware",
+              "description": "Ensure multi-point transmission gear locks from reputable European brands.",
+              "priority": "high",
+              "proTip": "Single-point latch locks get pried open easily and allow water seepage during monsoons. Specify multi-point gear locks (Roto, McCoy 8M, G-U, or Yale) with SS304 grade friction stays."
+            },
+            {
+              "id": "epdm-rubber-gaskets",
+              "title": "EPDM Weatherstripping Gaskets vs Cheap PVC",
+              "description": "Inspect sealing gaskets around glass beads and opening sashes.",
+              "priority": "medium",
+              "proTip": "Cheap black PVC gaskets harden, shrink, and crack in Indian summer within 2 years, leaking rain water and dust. Insist on vulcanized EPDM (Ethylene Propylene Diene Monomer) gaskets with 10-year warranty."
+            },
+            {
+              "id": "aluminium-powder-coating",
+              "title": "Aluminium Powder Coating Micron Thickness",
+              "description": "Verify architectural powder coating thickness (60-80 microns) or 15-20 micron anodizing.",
+              "priority": "medium",
+              "proTip": "For aluminium frames, demand Qualicoat-certified architectural powder coating with minimum 60-80 microns thickness. Cheaper industrial coating chalks and peels under UV sunlight."
+            },
+            {
+              "id": "drainage-slots-water-sill",
+              "title": "Drainage Weep Holes & Bottom Sill Slope",
+              "description": "Check for drainage weep slots and outward sill gradient to prevent monsoon water overflow.",
+              "priority": "medium",
+              "proTip": "Ensure bottom track has directional drainage weep holes with wind-flap covers. Without proper drainage slots, monsoon rainwater overflows into interior wooden flooring and carpets."
+            }
+          ]
+        },
+        {
+          "id": "water-purifier",
+          "name": "Water Purifier (RO + UV + UF)",
+          "icon": "water-purifier",
+          "image": "https://images.unsplash.com/photo-1669211659110-3f3db4119b65?auto=format&fit=crop&w=800&q=80",
+          "description": "Check raw water TDS, genuine TFC RO membrane brand, annual filter replacement costs, and food-grade tanks.",
+          "tips": "Test your tap/borewell water TDS before buying. If TDS is under 300 ppm, an aggressive RO is unnecessary and strips essential minerals. For borewell TDS > 500 ppm, verify genuine US/certified RO membrane.",
+          "checklist": [
+            {
+              "id": "raw-water-tds-test",
+              "title": "Raw Water TDS Test (RO vs UV Decision)",
+              "description": "Test incoming water TDS (Total Dissolved Solids) to choose the right purification technology.",
+              "priority": "high",
+              "proTip": "BIS standard IS 10500 states TDS up to 500 ppm is completely safe. For municipal/river water with TDS < 300, choose UV + UF. For borewell or tanker water with TDS > 500 ppm, RO is essential."
+            },
+            {
+              "id": "genuine-ro-membrane-brand",
+              "title": "Genuine TFC RO Membrane Brand",
+              "description": "Ensure thin-film composite (TFC) reverse osmosis membrane is from a certified global manufacturer.",
+              "priority": "high",
+              "proTip": "The RO membrane (0.0001 micron pore size) is the core engine. Insist on certified global membranes (Dow Filmtec, Dupont, Toray, or CSM). Avoid unbranded local membranes that clog and fail within 6 months."
+            },
+            {
+              "id": "food-grade-storage-tank",
+              "title": "Food-Grade Stainless Steel vs Plastic Tank",
+              "description": "Verify storage tank material and in-tank antibacterial protection.",
+              "priority": "high",
+              "proTip": "Plastic storage tanks develop bacterial biofilm if purified water sits for 2-3 days. Look for food-grade SS304 stainless steel tanks with in-tank UV-LED sterilization for pure, odor-free water."
+            },
+            {
+              "id": "amc-filter-replacement-pricing",
+              "title": "Annual Filter Replacement Cost (AMC) In Writing",
+              "description": "Clarify exact annual cost of replacing sediment, carbon, and RO membrane filters.",
+              "priority": "high",
+              "proTip": "An RO purifier may cost ₹12,000, but proprietary replacement filter sets cost ₹4,000-₹5,500 every year! Ask for the official spare part and AMC price list in writing before buying."
+            },
+            {
+              "id": "water-wastage-recovery-rate",
+              "title": "Water Recovery Ratio (High Recovery vs High Waste)",
+              "description": "Check recovery efficiency to prevent thousands of liters of clean water wastage.",
+              "priority": "medium",
+              "proTip": "Standard budget RO purifiers waste 3 to 4 liters of water for every 1 liter purified (25% recovery). Choose high-recovery models (50-60% recovery) and direct the rejection pipe to your washing machine or garden."
+            }
+          ]
         }
       ],
       "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
@@ -1921,6 +2240,515 @@ const APP_DATA = {
         }
       ],
       "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate & Property",
+      "icon": "real-estate",
+      "color": "#0d9488",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80",
+      "description": "Apartment possession handover inspection, RERA carpet area verification, title deed search, and plot boundary scrutiny.",
+      "products": [
+        {
+          "id": "flat-possession",
+          "name": "New Flat / Apartment Handover",
+          "icon": "flat-possession",
+          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80",
+          "description": "Occupancy Certificate (OC), RERA carpet area laser audit, tile hollow sounding, plumbing slope, and electrical earthing.",
+          "tips": "Never sign the builder possession handover letter or accept keys without a full physical inspection snags list and verifying the official municipal Occupancy Certificate (OC).",
+          "checklist": [
+            {
+              "id": "occupancy-certificate-fire-noc",
+              "title": "Full Occupancy Certificate (OC) & Fire NOC",
+              "description": "Verify local municipal authority has issued a valid, full Occupancy Certificate.",
+              "priority": "high",
+              "proTip": "Never take possession on a builder promise or \"applied for OC\". Living in a building without an OC is legally unauthorized, risks demolition, and makes bank resale loans impossible."
+            },
+            {
+              "id": "rera-carpet-area-laser-audit",
+              "title": "RERA Net Usable Carpet Area Laser Audit",
+              "description": "Physically measure internal room dimensions using a digital laser measure against RERA plan.",
+              "priority": "high",
+              "proTip": "RERA mandates sales strictly by net usable carpet area (excluding balconies and external walls). If measured area is > 3% below the agreement, you are legally entitled to a pro-rata refund with interest."
+            },
+            {
+              "id": "tile-hollow-sounding-buckling",
+              "title": "Tile Hollow Sounding & Leveling Test",
+              "description": "Tap every vitrified floor tile with a wooden mallet or golf ball to check for mortar voids.",
+              "priority": "high",
+              "proTip": "A hollow drum-like sound indicates cement mortar voids underneath. These tiles will crack or pop up under summer heat. Demand builder replace hollow tiles before signing possession."
+            },
+            {
+              "id": "bathroom-balcony-slope-test",
+              "title": "Bathroom & Balcony Drainage Slope Test",
+              "description": "Pour two buckets of water across bathroom and balcony floors to check drainage flow.",
+              "priority": "high",
+              "proTip": "Water must flow freely to the drain trap within 60 seconds without pooling. Reverse slopes cause stagnant puddles and permanent seepage into bedroom walls and downstairs ceilings."
+            },
+            {
+              "id": "wall-seepage-moisture-inspection",
+              "title": "Wall Seepage & Concealed Moisture Check",
+              "description": "Inspect walls adjoining plumbing ducts, bathroom shafts, and window sill perimeters.",
+              "priority": "high",
+              "proTip": "Check for efflorescence (white salt bloom) or bubbling paint. Run your hand under window sills and along bottom skirting tiles to catch concealed water leakage early."
+            },
+            {
+              "id": "electrical-earthing-rccb-trip",
+              "title": "Electrical Earth Wire & RCCB / ELCB Trip Test",
+              "description": "Test electrical sockets with a 3-pin socket tester and verify RCCB shock protection.",
+              "priority": "high",
+              "proTip": "Missing earth lines can cause fatal electric shocks from geysers and washing machines. Press the \"Test\" button on the central RCCB/ELCB breaker: power must cut off instantly."
+            },
+            {
+              "id": "doors-windows-hardware-fit",
+              "title": "Doors & Windows Alignment and Locking Check",
+              "description": "Check all wooden doors, sliding window tracks, lock mechanisms, and tower bolts.",
+              "priority": "medium",
+              "proTip": "Close and latch every door and window. Check for uneven gaps, sticky latches, or sliding panels that jump off tracks. Ensure main door has branded lock with all duplicate keys intact."
+            }
+          ]
+        },
+        {
+          "id": "plot-land",
+          "name": "Residential Plot / Land Purchase",
+          "icon": "plot-land",
+          "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
+          "description": "30-year title deed search report, RERA/DTCP layout approval, encumbrance certificate, and master plan road alignment.",
+          "tips": "Always engage an independent property advocate to conduct a 30-year title search. Never purchase unapproved revenue plots or agricultural land on verbal promises of future regularization.",
+          "checklist": [
+            {
+              "id": "title-search-encumbrance-certificate",
+              "title": "30-Year Encumbrance Certificate (EC) & Title Chain",
+              "description": "Verify uninterrupted 30-year ownership chain with no mortgages, court attachments, or disputes.",
+              "priority": "high",
+              "proTip": "Obtain a certified Form 15 Encumbrance Certificate for 30 years from the sub-registrar office. Hire an independent property lawyer to verify parental deeds and release deeds."
+            },
+            {
+              "id": "statutory-layout-approval",
+              "title": "Statutory Layout Approval (RERA / DTCP / BDA / HMDA)",
+              "description": "Confirm layout sanction from the statutory town planning authority.",
+              "priority": "high",
+              "proTip": "Never buy unapproved \"gram panchayat\" or agricultural plots sold with fake layout maps. Nationalized banks refuse home construction loans, and local authorities will deny building permits."
+            },
+            {
+              "id": "master-plan-road-demarcation",
+              "title": "Master Plan Zoning & Road Alignment Check",
+              "description": "Ensure plot does not overlap proposed master-plan road widening, lake buffers, or green belts.",
+              "priority": "high",
+              "proTip": "Cross-check plot survey number against the official master development plan. Verify it does not fall under high-tension power lines, lake buffer zones, or railway expansion corridors."
+            },
+            {
+              "id": "physical-boundary-fmb-survey",
+              "title": "Physical Boundary Survey & FMB Sketch Verification",
+              "description": "Hire a licensed surveyor to measure physical plot boundaries against the Field Measurement Book.",
+              "priority": "high",
+              "proTip": "Boundary encroachments are rampant. Measure exact road width in front of the plot and verify corner boundary stones match the official village FMB survey sketch before paying token advance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-power",
+      "name": "Solar & Power Backup",
+      "icon": "solar-power",
+      "color": "#e11d48",
+      "image": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=800&q=80",
+      "description": "Rooftop solar plants (PM Surya Ghar), DCR module compliance, inverters, and tubular/lithium home battery backup.",
+      "products": [
+        {
+          "id": "rooftop-solar",
+          "name": "Rooftop Solar Plant (PM Surya Ghar)",
+          "icon": "rooftop-solar",
+          "image": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=800&q=80",
+          "description": "DCR subsidy compliance, N-Type TOPCon bifacial panels, tier-1 inverter warranty, and hot-dip GI structures.",
+          "tips": "Ensure both solar cells and modules are DCR (Domestic Content Requirement) certified to claim government subsidy under PM Surya Ghar. Never compromise on hot-dip galvanized mounting structures and dedicated chemical earthing.",
+          "checklist": [
+            {
+              "id": "dcr-compliance-subsidy",
+              "title": "DCR Module Compliance for Government Subsidy",
+              "description": "Verify Domestic Content Requirement (DCR) certification for PM Surya Ghar subsidy claims.",
+              "priority": "high",
+              "proTip": "Both the solar cells and modules must be manufactured in India. If the installer uses imported Chinese cells, the National Portal will reject your central subsidy claim of up to ₹78,000!"
+            },
+            {
+              "id": "panel-technology-topcon-bifacial",
+              "title": "N-Type TOPCon or Mono PERC Bifacial Panels",
+              "description": "Confirm module efficiency (≥ 21.5%) and dual-sided power generation technology.",
+              "priority": "high",
+              "proTip": "Never accept obsolete polycrystalline panels (blue square cells with low 16% efficiency). Demand N-Type TOPCon bifacial half-cut panels with 25-year performance warranty (>80% output after 25 years)."
+            },
+            {
+              "id": "inverter-brand-topology",
+              "title": "Tier-1 Grid-Tie Inverter & 10-Year Warranty",
+              "description": "Select tier-1 string inverter or microinverters with minimum 10-year warranty.",
+              "priority": "high",
+              "proTip": "Solar panels last 25 years, but cheap inverters fail in 4-6 years. Choose tier-1 inverters (Enphase, Solis, Sungrow, Growatt, Havells) with dual MPPT trackers and built-in Wi-Fi monitoring."
+            },
+            {
+              "id": "hot-dip-gi-structure",
+              "title": "Hot-Dip Galvanized Iron (GI) Structure (150 km/h Wind)",
+              "description": "Ensure mounting structure has minimum 80-micron zinc coating designed for heavy wind loads.",
+              "priority": "high",
+              "proTip": "Demand hot-dip galvanized iron (GI) structures with minimum 80-micron zinc coating, designed for 150 km/h wind gusts. Painted mild steel (MS) structures rust and collapse within 3-4 monsoons."
+            },
+            {
+              "id": "chemical-earthing-lightning-arrestor",
+              "title": "Triple Chemical Earthing & Class-1 Lightning Arrestor",
+              "description": "Verify 3 dedicated chemical earthing pits for Solar DC, Inverter AC, and Lightning Arrester.",
+              "priority": "high",
+              "proTip": "Never share household ground with solar plant earthing! Insist on 3 separate chemical earthing pits with copper-bonded rods, and demand an earth resistance certificate showing < 2 Ohms."
+            }
+          ]
+        },
+        {
+          "id": "inverter-battery",
+          "name": "Home Inverter & Battery System",
+          "icon": "inverter-battery",
+          "image": "https://images.unsplash.com/photo-1676337167629-d896b3ed5724?auto=format&fit=crop&w=800&q=80",
+          "description": "Pure sine wave inverter, tall tubular C10 rating, battery capacity sizing, and full replacement warranty terms.",
+          "tips": "Always choose a 100% Pure Sine Wave inverter to protect sensitive home electronics, and pair with a C10 rated tall tubular or LiFePO4 battery with high full replacement warranty months.",
+          "checklist": [
+            {
+              "id": "pure-sine-wave-output",
+              "title": "100% Pure Sine Wave Output (No Humming)",
+              "description": "Ensure inverter output waveform is pure sine wave, identical to grid electricity.",
+              "priority": "high",
+              "proTip": "Square wave or modified sine wave inverters cause loud buzzing in ceiling fans, overheat laptop adapters, and damage refrigerator compressors. Only buy 100% Pure Sine Wave."
+            },
+            {
+              "id": "battery-type-tall-tubular",
+              "title": "Tall Tubular Battery (C10 Rated for Solar / Heavy Load)",
+              "description": "Verify battery plate technology and C-rating classification.",
+              "priority": "high",
+              "proTip": "Avoid flat-plate batteries that corrode within 2 years. Choose Tall Tubular C10-rated batteries (Luminous, Exide, Microtek) designed to deliver high startup surge current for refrigerators and mixer grinders."
+            },
+            {
+              "id": "capacity-load-sizing",
+              "title": "Capacity Sizing (VA Rating & Battery Ah Calculation)",
+              "description": "Calculate inverter VA rating and battery Ah to match your essential appliance backup hours.",
+              "priority": "high",
+              "proTip": "Total running load in Watts / 0.8 power factor = required Inverter VA. For 3 fans, 4 LED lights, and 1 TV running for 4 hours (approx 350W load), you need at least a 900VA inverter + 150Ah battery."
+            },
+            {
+              "id": "warranty-full-vs-prorata",
+              "title": "Full Free Replacement Warranty vs Pro-Rata",
+              "description": "Scrutinize warranty card breakdown between free replacement and pro-rata discounts.",
+              "priority": "high",
+              "proTip": "A \"60-month warranty\" label often means only 36 months free replacement + 24 months pro-rata (where you pay 60-80% of current MRP)! Look for maximum full free replacement duration in writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contracts-services",
+      "name": "Contracts & Services",
+      "icon": "contracts-services",
+      "color": "#0284c7",
+      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80",
+      "description": "Protect yourself from hidden deposit deductions, contractor delays, packer scams, and insurance claim rejections.",
+      "products": [
+        {
+          "id": "rental-flat",
+          "name": "Rental Flat & 11-Month Agreement",
+          "icon": "rental-flat",
+          "image": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80",
+          "description": "Deposit refund timeline, painting deduction cap, move-in dampness/appliance video audit, lock-in symmetry, and society NOC.",
+          "tips": "Take a continuous date-stamped walkthrough video of every wall, switch, AC, geyser, and tap BEFORE moving boxes in, and share it on WhatsApp with the owner/broker as permanent move-in evidence.",
+          "checklist": [
+            {
+              "id": "deposit-painting-deduction-cap",
+              "title": "Security Deposit Refund & Painting Deduction Clause",
+              "description": "Cap painting/cleaning deductions and mandate deposit refund upon key handover.",
+              "priority": "high",
+              "proTip": "Many landlords deduct an arbitrary full month rent for \"painting\" even if you stayed 6 months and walls are clean. Add a clause: \"Normal wear & tear excluded; painting deduction applies only if walls are damaged beyond fair wear.\""
+            },
+            {
+              "id": "movein-video-inventory-list",
+              "title": "Move-In Video Inventory & Appliance Working Proof",
+              "description": "Test geysers, ACs, chimney, exhaust fans, flush tanks, and door locks on day one.",
+              "priority": "high",
+              "proTip": "Record a 2-minute walkthrough video showing every scratch, damp patch, and working appliance, and send it to the landlord WhatsApp immediately so they cannot blame pre-existing defects on you at move-out."
+            },
+            {
+              "id": "lockin-notice-period-symmetry",
+              "title": "Symmetric Lock-In & Notice Period Clauses",
+              "description": "Ensure both tenant and landlord share the exact same notice period and lock-in protection.",
+              "priority": "high",
+              "proTip": "Never sign a one-sided agreement where tenant has a 6-month lock-in and 2-month notice, while landlord can evict in 15 days. Mandate 1-month or 2-month notice equally on both sides."
+            },
+            {
+              "id": "society-noc-visitor-rules",
+              "title": "RWA / Society NOC, Parking & Move-In Fee Check",
+              "description": "Verify RWA rules on bachelors, pets, guests, dedicated car/bike slot, and lift shifting charges.",
+              "priority": "high",
+              "proTip": "Societies frequently charge ₹2,000-₹5,000 non-refundable move-in/move-out fees and restrict late-night guests or delivery entry. Confirm society rules with the RWA office before paying token money."
+            },
+            {
+              "id": "electricity-submeter-maintenance-split",
+              "title": "Electricity Meter Reading, DG Back-Up & Maintenance Split",
+              "description": "Clarify monthly society maintenance, water tanker fees, and backup power unit tariff.",
+              "priority": "medium",
+              "proTip": "Note initial electricity & gas meter readings in the agreement. In high-rise societies, Diesel Generator (DG) power costs ₹20-₹30/unit — clarify whether fixed maintenance is included in rent or extra."
+            }
+          ]
+        },
+        {
+          "id": "home-contractor",
+          "name": "Interior Designer / Home Contractor",
+          "icon": "home-contractor",
+          "image": "https://images.unsplash.com/photo-1599420186985-5c3d1a038e84?auto=format&fit=crop&w=800&q=80",
+          "description": "Material brand/grade lock-in, milestone payments, weekly delay penalty, concealed wiring checks, and defect warranty.",
+          "tips": "Never pay more than 10-15% as booking advance, and always tie payments to completed site milestones (e.g., carcass delivered, laminates pressed) — never calendar dates.",
+          "checklist": [
+            {
+              "id": "boq-material-brand-grade-lock",
+              "title": "Line-by-Line BOQ with Exact Material Brands & Grades",
+              "description": "Require specific brands, thickness, and IS codes (e.g., Century/Greenply BWP IS:710, Hettich) in BOQ.",
+              "priority": "high",
+              "proTip": "Vague BOQs stating \"18mm waterproof ply & branded hinges\" let contractors substitute cheap local MR plywood and ₹40 unbranded hinges. Insist on exact brand, thickness, laminate code (1.0mm), and edge-band (2mm PVC) in writing."
+            },
+            {
+              "id": "milestone-linked-payment-plan",
+              "title": "Milestone-Linked Payment Schedule (Hold 10% Snag Retention)",
+              "description": "Pay strictly after verified work delivery, keeping 10% retention until final snag clearance.",
+              "priority": "high",
+              "proTip": "The #1 interior scam is taking 60-80% advance before woodwork arrives at site, then disappearing or delaying 6 months. Follow 10% design -> 30% on material arrival at flat -> 30% on installation -> 20% finishing -> 10% after snag handover."
+            },
+            {
+              "id": "handover-date-delay-penalty",
+              "title": "Fixed Handover Date & Weekly Delay Penalty Clause",
+              "description": "Include a binding completion date with a per-week liquidated penalty for unexcused delays.",
+              "priority": "high",
+              "proTip": "Without a written delay penalty (e.g., 0.5% to 1% of project value per week of delay), contractors routinely stretch 45-day projects to 6 months while you pay double rent."
+            },
+            {
+              "id": "hidden-exclusions-civil-electrical",
+              "title": "Clear Scope for Civil, Electrical, Deep Cleaning & Debris",
+              "description": "Verify whether demolition, rubble disposal, core cutting, painting, and lights installation are included.",
+              "priority": "medium",
+              "proTip": "Unexpected \"extra work\" bills inflate interior budgets by 20-30%. Explicitly list debris removal, society elevator padding, false ceiling electrical wiring, and post-work deep cleaning in the contract."
+            },
+            {
+              "id": "waterproofing-carpentry-warranty",
+              "title": "5-to-10 Year Defect Liability & Hardware Warranty",
+              "description": "Demand written workmanship warranty alongside manufacturer hardware warranty cards.",
+              "priority": "medium",
+              "proTip": "Ensure hinges/channels carry original brand QR codes/invoice for 10-year replacement, and contractor signs a 1-year free rectification guarantee for laminate peeling, drawer alignment, and grouting."
+            }
+          ]
+        },
+        {
+          "id": "packers-movers",
+          "name": "Packers & Movers",
+          "icon": "packers-movers",
+          "image": "https://images.unsplash.com/photo-1624137527136-66e631bdaa0e?auto=format&fit=crop&w=800&q=80",
+          "description": "Fixed pre-move survey quote, GSTIN/IBA verification, transit insurance terms, dedicated vehicle lock, and zero hidden unloading fees.",
+          "tips": "Beware of aggregators quoting unrealistically low ₹4,000 inter-city prices over phone — they hold goods hostage mid-way and demand 3x payment at delivery.",
+          "checklist": [
+            {
+              "id": "written-all-inclusive-survey-quote",
+              "title": "Written All-Inclusive Quote After Video/Physical Survey",
+              "description": "Lock a binding price including packing material, loading, transport, unloading, and GST.",
+              "priority": "high",
+              "proTip": "Scammers quote low base rates, load your furniture onto the truck, then add \"carton charges, floor charges, rope charges, and CFT volume difference\" at destination. Insist on a stamped final quote specifying \"Zero hidden destination charges\"."
+            },
+            {
+              "id": "gstin-office-address-verification",
+              "title": "Verify Valid GSTIN, Office Address & IBA Code (if needed)",
+              "description": "Confirm company registration on the GST portal and never transfer money to random personal UPIs.",
+              "priority": "high",
+              "proTip": "Search the company GST number on gst.gov.in to confirm active status and legal trade name. Many fake websites impersonate Agarwal/Leo Packers with slightly altered domain names and personal bank accounts."
+            },
+            {
+              "id": "transit-insurance-all-risk",
+              "title": "Comprehensive Transit Insurance Policy Document",
+              "description": "Understand the difference between \"Carrier Risk\" (accident only) vs \"All-Risk\" (breakage/scratches).",
+              "priority": "high",
+              "proTip": "Standard 1.5% \"FOV insurance\" often covers only truck fires or highway accidents, NOT broken TV screens or scratched wardrobes. Demand the actual insurance policy PDF with declared item values before the truck departs."
+            },
+            {
+              "id": "dedicated-truck-gps-seal",
+              "title": "Dedicated vs Shared Truck & Tamper-Proof Lock",
+              "description": "Confirm whether you booked a dedicated closed container or shared part-load, plus exact delivery ETA.",
+              "priority": "medium",
+              "proTip": "For dedicated closed trucks, snap a photo of the truck number plate, driver Aadhaar/DL, and put your own numbered padlock or zip-seal on the container door until unloading."
+            }
+          ]
+        },
+        {
+          "id": "insurance-policy",
+          "name": "Health & Term Insurance Policy",
+          "icon": "insurance-policy",
+          "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80",
+          "description": "Zero room-rent cap, zero co-pay, consumables cover, PED waiting periods, and non-medical disclosure rules.",
+          "tips": "A cheap health insurance premium with a 1% room rent limit or 20% co-pay can cut your hospital claim payout in half via proportionate deductions.",
+          "checklist": [
+            {
+              "id": "no-room-rent-capping",
+              "title": "Zero Room-Rent & ICU Capping (No Proportionate Deduction)",
+              "description": "Ensure the policy offers \"Any Room / Single Private AC Room without financial cap\".",
+              "priority": "high",
+              "proTip": "If your policy caps room rent at ₹5,000/day and you take a ₹10,000 room, the insurer won’t just subtract ₹5,000 — they apply \"proportionate deduction\" and slash your ENTIRE surgeon, OT, and diagnostic bill by 50%!"
+            },
+            {
+              "id": "zero-copay-disease-sublimits",
+              "title": "Zero Co-Pay & Zero Disease-Wise Sub-Limits",
+              "description": "Verify no mandatory co-payment % and no artificial limits on cataract, knee replacement, or cardiac stents.",
+              "priority": "high",
+              "proTip": "Look out for hidden 10-20% co-pay clauses (especially in senior plans or Zone-B/Zone-C upgrade rules) and disease caps like \"₹40,000 max for cataract\". Choose clean policies without sub-limits."
+            },
+            {
+              "id": "consumables-non-medical-rider",
+              "title": "Consumables Cover & Modern Treatment Inclusion",
+              "description": "Include PPE kits, gloves, syringes, robotic surgery, and oral chemotherapy (often 10-15% of hospital bills).",
+              "priority": "high",
+              "proTip": "Without a Consumables / Non-Medical Expenses rider, hospitals charge ₹15,000-₹40,000 out of pocket for surgical disposables on every major admission."
+            },
+            {
+              "id": "full-ped-medical-disclosure",
+              "title": "100% Honest Pre-Existing Disease (PED) Disclosure",
+              "description": "Declare diabetes, BP, thyroid, asthma, past surgeries, and smoking honestly on the proposal form.",
+              "priority": "high",
+              "proTip": "Agents sometimes tell buyers \"don’t mention mild BP or childhood asthma so policy issues fast\". Never do this! Insurers reject claims years later under \"Non-Disclosure of Material Facts\". Review the submitted proposal PDF yourself."
+            },
+            {
+              "id": "waiting-periods-restoration",
+              "title": "PED Waiting Periods, Restoration & Claim Settlement Ratio",
+              "description": "Check 30-day initial, 2-year slow-growing, and 2-to-3 year PED waiting periods plus unlimited restoration.",
+              "priority": "medium",
+              "proTip": "Verify both Claim Settlement Ratio (aim > 97% for term, > 90% within 3 months for health) and Incurred Claim Ratio (60-85% healthy range) plus cashless network hospitals near your home."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "new-home-bundle",
+      "title": "Moving Into a New Home",
+      "subtitle": "End-to-end handover, interiors, furniture & appliances bundle",
+      "color": "#10b981",
+      "icon": "home-interior",
+      "items": [
+        {
+          "categoryId": "real-estate",
+          "productId": "flat-possession"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "paint"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "tiles-flooring"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "modular-kitchen"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "windows-doors"
+        },
+        {
+          "categoryId": "furniture",
+          "productId": "sofa"
+        },
+        {
+          "categoryId": "electronics",
+          "productId": "air-conditioner"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "water-purifier"
+        }
+      ]
+    },
+    {
+      "id": "rental-shift-bundle",
+      "title": "Shifting to a Rental Flat",
+      "subtitle": "Rent agreement, movers & daily essentials without deposit traps",
+      "color": "#0284c7",
+      "icon": "rental-flat",
+      "items": [
+        {
+          "categoryId": "contracts-services",
+          "productId": "rental-flat"
+        },
+        {
+          "categoryId": "contracts-services",
+          "productId": "packers-movers"
+        },
+        {
+          "categoryId": "furniture",
+          "productId": "bed-mattress"
+        },
+        {
+          "categoryId": "electronics",
+          "productId": "refrigerator"
+        },
+        {
+          "categoryId": "electronics",
+          "productId": "washing-machine"
+        },
+        {
+          "categoryId": "home-interior",
+          "productId": "water-purifier"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-buyer-bundle",
+      "title": "Buying a Car or EV",
+      "subtitle": "Pre-delivery inspection, EV battery check & insurance protection",
+      "color": "#f97316",
+      "icon": "automobiles",
+      "items": [
+        {
+          "categoryId": "automobiles",
+          "productId": "new-car"
+        },
+        {
+          "categoryId": "automobiles",
+          "productId": "used-car"
+        },
+        {
+          "categoryId": "automobiles",
+          "productId": "ev-vehicle"
+        },
+        {
+          "categoryId": "contracts-services",
+          "productId": "insurance-policy"
+        }
+      ]
+    },
+    {
+      "id": "wedding-gold-bundle",
+      "title": "Wedding & Jewelry Shopping",
+      "subtitle": "HUID gold hallmarking, IGI diamonds & bespoke tailoring",
+      "color": "#eab308",
+      "icon": "jewelry",
+      "items": [
+        {
+          "categoryId": "jewelry",
+          "productId": "gold-jewelry"
+        },
+        {
+          "categoryId": "jewelry",
+          "productId": "diamond-jewelry"
+        },
+        {
+          "categoryId": "fashion",
+          "productId": "formal-suit"
+        },
+        {
+          "categoryId": "fashion",
+          "productId": "leather-shoes"
+        }
+      ]
     }
   ]
 };

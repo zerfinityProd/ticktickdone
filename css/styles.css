@@ -1639,3 +1639,628 @@ button {
     flex-direction: column;
   }
 }
+
+/* ==========================================================================
+   20. HEADER ACTIONS & HINGLISH LANGUAGE TOGGLE
+   ========================================================================== */
+.header-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex: 0 1 440px;
+  justify-content: flex-end;
+}
+
+.lang-toggle-btn {
+  white-space: nowrap;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transition: all 0.2s var(--ease-spring);
+  flex-shrink: 0;
+}
+
+.lang-toggle-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+.lang-toggle-btn.is-hinglish {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+@media (max-width: 640px) {
+  .header-actions-group {
+    gap: 0.45rem;
+  }
+  .brand-logo {
+    height: 30px;
+  }
+  .lang-toggle-btn {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.72rem;
+  }
+  .search-input-wrapper {
+    padding: 0.38rem 0.65rem;
+  }
+}
+
+/* ==========================================================================
+   21. LIFE-EVENT BUNDLES CAROUSEL & MODAL
+   ========================================================================== */
+.bundles-section {
+  margin-bottom: 1.75rem;
+}
+
+.bundle-section-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-top: 0.15rem;
+}
+
+.bundles-scroll-row {
+  display: flex;
+  gap: 0.95rem;
+  overflow-x: auto;
+  padding: 0.35rem 0 0.75rem;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bundles-scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.bundle-card {
+  flex: 0 0 250px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-top: 4px solid var(--bundle-color, var(--color-primary));
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+}
+
+.bundle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.bundle-card:active {
+  transform: scale(0.97);
+}
+
+.bundle-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.bundle-icon {
+  font-size: 1.35rem;
+  color: var(--bundle-color, var(--color-primary));
+  display: flex;
+}
+
+.bundle-count-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+  background: #f1f5f9;
+  color: var(--color-text-secondary);
+}
+
+.bundle-title {
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.bundle-sub {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  margin-bottom: 0.85rem;
+}
+
+.bundle-progress-mini {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.bundle-track-mini {
+  flex: 1;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.bundle-fill-mini {
+  height: 100%;
+  border-radius: var(--radius-full);
+}
+
+.bundle-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.bundle-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.7rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  transition: all 0.18s ease;
+}
+
+.bundle-item-row:hover {
+  border-color: var(--color-primary);
+  background: #f8fafc;
+}
+
+.bundle-item-thumb {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.bundle-item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.bundle-item-cat {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.bundle-item-name {
+  font-family: var(--font-heading);
+  font-size: 0.94rem;
+  color: var(--color-text);
+  margin-bottom: 0.3rem;
+}
+
+.bundle-item-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bundle-item-track {
+  flex: 1;
+  height: 5px;
+  background: #f1f5f9;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.bundle-item-fill {
+  height: 100%;
+}
+
+.bundle-item-pct {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.bundle-item-arrow {
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+/* ==========================================================================
+   22. MASTER TIP CALLOUT & INTERACTIVE CALCULATOR WIDGET
+   ========================================================================== */
+.master-tip-callout {
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: #ecfdf5;
+  border-left: 3px solid var(--color-primary);
+  font-size: 0.84rem;
+  color: #065f46;
+  line-height: 1.45;
+}
+
+.calc-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-md);
+}
+
+.calc-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.calc-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.calc-header h3 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.calc-header p {
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+.calc-inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.calc-field span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.calc-field input,
+.calc-field select {
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.calc-field input:focus,
+.calc-field select:focus {
+  border-color: #34d399;
+}
+
+.calc-result-box {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+}
+
+.calc-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  font-size: 0.84rem;
+}
+
+.calc-metrics > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.calc-metrics span {
+  font-size: 0.72rem;
+  color: #94a3b8;
+}
+
+.calc-metrics strong {
+  color: #ffffff;
+  font-family: var(--font-heading);
+}
+
+.calc-metrics .calc-total strong {
+  color: #34d399;
+  font-size: 1rem;
+}
+
+.calc-verdict {
+  margin-top: 0.7rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.calc-verdict.good {
+  background: rgba(16, 185, 129, 0.18);
+  color: #a7f3d0;
+}
+
+.calc-verdict.warn {
+  background: rgba(239, 68, 68, 0.22);
+  color: #fecaca;
+}
+
+/* ==========================================================================
+   23. RISK STATUS BADGES & ASK SALESPERSON SCRIPT
+   ========================================================================== */
+.progress-status-pill.high-risk {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
+
+.progress-status-pill.low-risk {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.active-risk-text {
+  display: inline-block;
+  margin-top: 0.3rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+.active-safe-text {
+  display: inline-block;
+  margin-top: 0.3rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.ask-salesperson-chip {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.8rem;
+  color: #1e3a8a;
+  line-height: 1.45;
+}
+
+.ask-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 800;
+  margin-right: 0.35rem;
+}
+
+.ask-quote {
+  font-style: italic;
+}
+
+/* ==========================================================================
+   24. SHOWROOM SHOP QUOTES & COMPARISON
+   ========================================================================== */
+.quotes-section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.quotes-header h3 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.quotes-header p {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.85rem;
+}
+
+.quotes-form {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1.5fr auto;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.quotes-form input {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  outline: none;
+  background: #f8fafc;
+}
+
+.quotes-form input:focus {
+  border-color: var(--color-primary);
+  background: #ffffff;
+}
+
+@media (max-width: 720px) {
+  .quotes-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.quotes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.75rem;
+}
+
+.quotes-empty {
+  font-size: 0.82rem;
+  color: var(--color-text-tertiary);
+  font-style: italic;
+}
+
+.quote-saved-item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.quote-saved-item.best-price {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+.quote-saved-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.quote-price-tag {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-primary-dark);
+}
+
+.quote-best-badge {
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-full);
+  background: #10b981;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.quote-saved-note {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+}
+
+.quote-saved-meta {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--color-text-tertiary);
+}
+
+.quote-del-btn {
+  color: var(--color-text-tertiary);
+  padding: 0.2rem;
+  display: flex;
+}
+
+.quote-del-btn:hover {
+  color: var(--color-high);
+}
+
+/* ==========================================================================
+   25. PRINT SCORECARD & PDF EXPORT STYLESHEET
+   ========================================================================== */
+.print-scorecard-header {
+  display: none;
+}
+
+@media print {
+  .app-header,
+  .bottom-nav-bar,
+  .app-footer,
+  .no-print,
+  .toast,
+  #confetti-container,
+  .checklist-hero-img-wrap {
+    display: none !important;
+  }
+
+  body, .app-root, .checklist-canvas {
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-scorecard-header {
+    display: block !important;
+    border: 2px solid #0f172a;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .print-brand-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    color: #059669;
+    margin-bottom: 0.35rem;
+  }
+
+  .print-scorecard-header h2 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .print-url {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin-top: 0.25rem;
+  }
+
+  .interactive-progress-card {
+    position: static !important;
+    box-shadow: none !important;
+  }
+
+  .checklist-row {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+}
